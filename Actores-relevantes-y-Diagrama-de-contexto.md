@@ -2,7 +2,9 @@
 
 ## Actores relevantes
 
-1) Cliente: Persona que interactúa con la web, simula, solicita, aporta antecedentes, pasa evaluación, firma digital y recibe el desembolso; luego paga sus cuotas. 
+1) Cliente: 
+
+* Persona que interactúa con la web, simula, solicita, aporta antecedentes, pasa evaluación, firma digital y recibe el desembolso; luego paga sus cuotas. 
 
 2) Áreas internas:
 

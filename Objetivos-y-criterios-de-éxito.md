@@ -22,7 +22,7 @@ Se refiere a la identificación y búsqueda de la base de los antecedentes finan
 9. **Pago de cuotas:** portales (Transbank/Servipag/otros), con **Reglas de Pago** (ej. no pago de más de 1 cuota futura) y confirmación al Core.
 
 ## Criterios de éxito (SLA/NPS/CSAT)
-- **SLA aprobación**: ≤ **24 horas** (después de la solicitud dicha y aprobada por el equipo.
+- **SLA aprobación**: ≤ **24 horas** (después de la solicitud dicha y aprobada por el equipo).
 - **SLA desembolso**: ≤ **1 hora** desde activación.
 - **Conversión** De la Simulación hecha y dada con la solicitud, este debe ser mayor o igual que la decisión tomada.
 - **NPS/CSAT** digital ≥ **Z**. (Se entiende por NPS como el puntaje o fidelidad que posee el cliente en términos financieros, mientras que el CSAT se entiende como la satisfacción del cliente)

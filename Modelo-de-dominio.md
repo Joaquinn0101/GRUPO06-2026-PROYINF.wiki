@@ -92,11 +92,6 @@ class AvisoCobranza {
   +tipo
   +fechaEnvio
 }
-class Campaña {
-  +nombre
-  +fecha
-  +montoPreAprobado
-}
 class Tarifa {
   +tipo
   +valor
@@ -120,6 +115,5 @@ Prestamo "1" --> "1..*" Cuota
 Cuota "1" --> "0..*" Pago
 Pago "1" --> "1" MedioPago
 Prestamo "1" --> "0..*" AvisoCobranza
-Campaña "0..1" --> "0..*" Solicitud : origina
 Tarifa "0..*" --> "0..*" Prestamo : aplicaA
 ```

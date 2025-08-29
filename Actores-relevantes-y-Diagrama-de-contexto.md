@@ -27,4 +27,4 @@
 ## Diagrama de contexto
 
 
-<img width="1980" height="1280" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/30b1d66c-4ecd-4271-83c3-ddbae77b41f6" />
+<img width="400" height="400" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/30b1d66c-4ecd-4271-83c3-ddbae77b41f6" />

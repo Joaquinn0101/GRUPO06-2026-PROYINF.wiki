@@ -25,5 +25,5 @@
 * Mensajería: SMS, mail, WhatsApp. 
 
 ## Diagrama de contexto
-![Diagrama](/imagenes/Diagrama_de_contexto.png)
+![Diagrama](imagenes/Diagrama_de_contexto.png)
 

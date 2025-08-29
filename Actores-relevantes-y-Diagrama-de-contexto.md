@@ -26,4 +26,4 @@
 
 ## Diagrama de contexto
 ![Diagrama](imagenes/Diagrama_de_contexto.png)
-
+[text](imagenes/Diagrama_de_contexto.png)

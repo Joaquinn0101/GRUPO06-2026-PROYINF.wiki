@@ -1,7 +1,6 @@
 # Modelo de dominio
 
 ```mermaid
-
 classDiagram
 class Cliente {
   +rut
@@ -9,89 +8,84 @@ class Cliente {
   +email
   +celular
 }
-class Simulacion {
-  +monto
-  +plazoMeses
-  +tasa
-  +fecha
-}
-class Solicitud {
-  +fecha
-  +montoSolicitado
-  +canal
-  +estado
-}
-class Documento {
-  +tipo
-  +uri
-  +hash
-  +fechaCarga
-}
-class EvaluacionRiesgo {
-  +puntaje
-  +decision
-  +fecha
-  +motivos
-}
-class ReglaAdmisibilidad {
-  +codigo
-  +descripcion
-  +vigente
-}
-class Prestamo {
-  +id
-  +monto
-  +tasaAnual
-  +plazoMeses
-  +fechaActivacion
-}
-class Contrato {
-  +numero
-  +fechaEmision
-  +uriPDF
-}
-class Firma {
-  +proveedor
-  +metodo
-  +timestamp
-}
-class EvidenciaFirma {
-  +hash
-  +certificado
-  +uri
-}
-class Desembolso {
-  +fecha
-  +monto
-  +confirmacion
-}
+
 class CuentaBancaria {
   +banco
   +tipo
   +numero
   +titular
 }
+
+class Simulacion {
+  +monto
+  +plazoMeses
+  +tasa
+  +fecha
+}
+
+class Solicitud {
+  +fecha
+  +montoSolicitado
+  +canal
+  +estado
+}
+
+class EvaluacionRiesgo {
+  +puntaje
+  +decision
+  +fecha
+  +motivos
+}
+
+class Prestamo {
+  +id
+  +monto
+  +tasaAnual
+  +plazoMeses
+  +fechaActivacion
+  +estado
+}
+
+class DocumentoContrato {
+  +tipo
+  +uriPDF
+  +hash
+  +fechaEmision
+  +firmaProveedor
+  +firmaMetodo
+  +firmaTimestamp
+  +certificado
+}
+
+class Desembolso {
+  +fecha
+  +monto
+  +confirmacion
+}
+
 class Cuota {
   +nro
   +vencimiento
   +capital
   +interes
   +estado
+  +saldo
 }
+
 class Pago {
   +fecha
   +monto
   +codigoTx
   +autorizador
+  +medio
 }
-class MedioPago {
-  +proveedor
-  +canal
-}
+
 class AvisoCobranza {
   +tipo
   +fechaEnvio
+  +canal
 }
+
 class Tarifa {
   +tipo
   +valor
@@ -99,21 +93,46 @@ class Tarifa {
   +vigenciaHasta
 }
 
+class ReglaAdmisibilidad {
+  +codigo
+  +descripcion
+  +vigente
+}
+
+class ReglaRiesgo {
+  +codigo
+  +descripcion
+  +vigente
+}
+
+Cliente "1" -- "1..*" CuentaBancaria
+Cliente "1" --> "0..*" Simulacion
 Cliente "1" --> "0..*" Solicitud
 Cliente "1" --> "0..*" Prestamo
+
 Simulacion "1" --> "0..1" Solicitud : baseDe
-Solicitud "1" --> "0..*" Documento
 Solicitud "1" --> "1" EvaluacionRiesgo
-EvaluacionRiesgo "1" --> "0..*" ReglaAdmisibilidad : verifica
 Solicitud "0..1" --> "1" Prestamo : aprueba
-Prestamo "1" --> "1" Contrato
-Contrato "1" --> "1" Firma
-Firma "1" --> "1" EvidenciaFirma
-Prestamo "1" --> "1" Desembolso
-Desembolso "1" --> "1" CuentaBancaria
+
+EvaluacionRiesgo "1" --> "0..*" ReglaRiesgo : aplica
+Solicitud "1" --> "0..*" ReglaAdmisibilidad : verifica
+
+Prestamo "1" --> "1..2" DocumentoContrato
+Prestamo "1" --> "1..*" Desembolso
+Desembolso "1" --> "1" CuentaBancaria : destino
+
 Prestamo "1" --> "1..*" Cuota
 Cuota "1" --> "0..*" Pago
-Pago "1" --> "1" MedioPago
+
 Prestamo "1" --> "0..*" AvisoCobranza
-Tarifa "0..*" --> "0..*" Prestamo : aplicaA
+AvisoCobranza "0..*" --> "0..1" Cuota : refiereA
+
+Tarifa "0..*" --> "0..*" Simulacion : usadaEn
+Tarifa "0..*" --> "0..*" Prestamo : aplicadaEn
+
+note for Solicitud "estado ∈ {ingresada, rechazada, aprobada}"
+note for EvaluacionRiesgo "decision ∈ {aprueba, rechaza, condicional}"
+note for Prestamo "estado ∈ {activo, pagado, moroso, vencido}"
+note for Cuota "estado ∈ {pendiente, pagada, atrasada}"
+note for Pago "medio ∈ {WEBPAY, SERVIPAG, TRANSFERENCIA}"
 ```

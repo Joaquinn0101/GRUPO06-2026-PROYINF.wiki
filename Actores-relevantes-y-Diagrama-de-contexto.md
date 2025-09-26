@@ -1,32 +1,15 @@
 # Actores relevantes y Diagrama de contexto 
 
-## Actores relevantes
+### 1. Cliente
+Persona que interactúa con la WEB/APP para simular, solicitar, aportar antecedentes, recibir la evaluación, firmar contratos, obtener el desembolso y realizar pagos de cuotas.
 
-1) Cliente: 
-
-* Persona que interactúa con la WEB/APP, simula, solicita, aporta antecedentes, pasa evaluación, firma digital y recibe el desembolso; luego paga sus cuotas. 
-
-2) Áreas internas:
-
-* Marketing
-* Riesgo
-* Operaciones 
-* Tesorería
-* Cobranza 
-* TI
-* Legal
-
-3) Proveedores y terceros:
-
-* Autenticación/Identidad: Biométrica y ClaveÚnica.
-* Firma Digital Avanzada: Entidad certificadora.
-* Información externa: Equifax o DICOM.
-* Pagos: Webpay Transbank.
-* Mensajería: SMS, mail, WhatsApp. 
+### 2. Actores externos principales
+- **Banco del Cliente**: Recibe la orden de desembolso y transfiere los fondos al solicitante.
+- **Pasarelas de Pago (Webpay, Servipag, etc.)**: Procesan los pagos de cuotas y notifican al sistema.
+- **Entidad Certificadora**: Realiza la firma digital avanzada de los contratos.
+- **Clave Única**: Autentica la identidad del cliente.
+- **DICOM / Equifax**: Proveen información crediticia y financiera para la evaluación de riesgo.
 
 ## Diagrama de contexto
 
-
-<p align="center">
-  <img width="800" height="600" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/30b1d66c-4ecd-4271-83c3-ddbae77b41f6" />
-</p>
+<img width="1046" height="568" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/41f94d80-e8ef-4187-9196-23a330e22447" />

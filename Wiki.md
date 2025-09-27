@@ -6,4 +6,5 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [[Objetivos y criterios de éxito]]
 - [[Actores relevantes y Diagrama de contexto]]
 - [[Modelo de dominio]]
+- [[Diagramas de secuencia]]
 - [[Evidencia proyecto base]]

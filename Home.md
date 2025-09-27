@@ -1,1 +1,0 @@
-Welcome to the GRUPOSEGFAULT-2025-PROYINF wiki!

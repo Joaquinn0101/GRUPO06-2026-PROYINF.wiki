@@ -1,0 +1,10 @@
+# Wiki – Grupo 6
+
+Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes de nuestro proyecto, si le da click en los puntos del índice, será redirigido al apartado seleccionado.
+
+## Índice
+- [[Objetivos y criterios de éxito]]
+- [[Actores relevantes y Diagrama de contexto]]
+- [[Modelo de dominio]]
+- [[Diagramas de secuencia]]
+- [[Evidencia proyecto base]]

@@ -1,0 +1,34 @@
+###  Solicitar préstamo y recibir respuesta
+
+```mermaid
+sequenceDiagram
+    participant C as Cliente
+    participant S as Sistema de Préstamos Digitales
+    participant V as Servicio de Validación de Datos
+    participant E as Sistema de Evaluación de Riesgo
+    participant F as Pasarela de Firma Digital
+    participant N as Notificaciones
+
+    C->>S: Ingresa solicitud de préstamo (datos personales, monto, plazo)
+    S->>S: Registra solicitud
+    S->>V: Envía datos para validación de reglas de admisibilidad
+    V->>S: Responde validación (admisible o no)
+    alt Solicitud válida
+        S->>E: Envía datos para evaluación de riesgo (puntaje)
+        E->>S: Devuelve puntaje de crédito
+        S->>S: Decide aprobación/rechazo basado en puntaje
+        alt Aprobada
+            S->>N: Envía notificación de aceptación al Cliente
+            N->>C: Notificación de aceptación
+            S->>F: Envia solicitud de firma digital (contrato)
+            F->>C: Solicita firma digital
+        else Rechazada
+            S->>N: Envía notificación de rechazo al Cliente
+            N->>C: Notificación de rechazo y motivos
+        end
+    else Solicitud no válida
+        S->>N: Notificación de rechazo por admisibilidad
+        N->>C: Notificación de rechazo por reglas de admisibilidad
+    end
+
+```

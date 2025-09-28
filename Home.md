@@ -6,5 +6,6 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [[Objetivos y criterios de éxito]]
 - [[Actores relevantes y Diagrama de contexto]]
 - [[Modelo de dominio]]
+- [Historias de usuario](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/issues)
 - [[Diagramas de secuencia]]
 - [Evidencia proyecto base](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/tree/dev/code)

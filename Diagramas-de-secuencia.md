@@ -76,7 +76,7 @@ sequenceDiagram
     actor C as Cliente
     participant D as Canal Digital
     participant S as Motor de Préstamos
-    participant R as Motor de Reglas de pago
+    participant R as Motor de Reglas de Pago
     participant G as Pasarela tipo Transbank/WebPay/ServiPag
     participant N as Notificaciones
 

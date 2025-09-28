@@ -20,7 +20,7 @@ sequenceDiagram
         alt Aprobada
             S->>N: Envía notificación de aceptación al Cliente
             N->>C: Notificación de aceptación
-            S->>F: Envia solicitud de firma digital (contrato)
+            S->>F: Envía solicitud de firma digital (contrato)
             F->>C: Solicita firma digital
         else Rechazada
             S->>N: Envía notificación de rechazo al Cliente
@@ -32,3 +32,36 @@ sequenceDiagram
     end
 
 ```
+----
+
+### HU 2 - Evaluación de Riesgo del Préstamo utilizando el modelo de Scoring
+
+```mermaid
+sequenceDiagram
+    actor C as Cliente/Solicitante
+    participant S as Sistema de Préstamos Digitales
+    participant E as Motor de Scoring
+    participant R as Motor de Reglas de Riesgo
+    participant X as DICOM/Equifax
+    participant N as Notificaciones
+
+    S->>E: ejecutarScoring(solicitudId, datos)
+    par Consulta externa
+        E->>X: consultarFinanciera(rut)
+        X-->>E: reporte
+    and Preparación de features
+        E->>E: prepararFeatures(datos, docs)
+    end
+    E-->>S: puntaje
+
+    S->>R: evaluar(puntaje, politicas)
+    R-->>S: decision {estado, umbral, motivo}
+
+    alt Aprobada
+        S->>N: enviarAceptacion(cliente, puntaje)
+        N-->>C: notificarAceptacion
+        S->>S: habilitarPasoFirma
+    else Rechazada
+        S->>N: enviarRechazo(cliente, motivo)
+        N-->>C: notificarRechazo
+    end

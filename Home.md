@@ -7,4 +7,4 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [[Actores relevantes y Diagrama de contexto]]
 - [[Modelo de dominio]]
 - [[Diagramas de secuencia]]
-- [[Evidencia proyecto base]]
+- [Evidencia proyecto base](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/tree/dev/code)

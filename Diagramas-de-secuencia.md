@@ -66,3 +66,71 @@ sequenceDiagram
         N-->>C: notificarRechazo
     end
 
+```
+
+### HU 3 - Pagar cuotas de préstamo digitalmente
+
+```mermaid
+
+sequenceDiagram
+    %% Personas & Sistemas
+    actor C as Cliente
+    participant D as Canal Digital (Web/App)
+    participant S as Core Créditos
+    participant R as Motor de Reglas de Pago
+    participant G as Pasarela de Pago (Transbank/WebPay/ServiPag)
+    participant B as Banco/Emisor
+    participant N as Notificaciones
+    participant K as Conciliación/Backoffice
+    participant CMB as Servicio de Comprobantes
+
+    %% (A) Recordatorios previos al vencimiento
+    S->>S: Detecta cuotas próximas a vencimiento
+    S->>N: Genera recordatorios (monto, fecha límite, link de pago)
+    N-->>C: Envía Correo/WhatsApp con enlace a D
+
+    %% (B) Inicio de pago
+    C->>D: Inicia flujo y selecciona cuota pendiente
+    D->>S: solicitarDetalleCuota(cuotaId)
+    S-->>D: detalleCuota {monto, vencimiento, estado}
+    C->>D: Elige medio de pago (Transbank/WebPay/ServiPag)
+
+    %% (C) Validaciones de negocio
+    D->>R: validarPago(cuotaId, reglas)
+    alt Reglas OK
+        R-->>D: validacion=OK
+        D->>G: crearTransaccion(monto, metadata: cuotaId, refPago)
+        G-->>D: redirectURL / token
+        D-->>C: Redirige a formulario de G
+        C->>G: Ingresa datos y confirma
+        G->>B: Autorizar/Procesar cargo
+        B-->>G: Autorización (aprobada/rechazada)
+        alt Autorizada
+            G->>S: webhook notificaResultado(refPago=OK, cuotaId, authCode)
+            S->>S: actualizarEstadoCuota(cuotaId=pagada)
+            S->>CMB: emitirComprobante(cuotaId, refPago, authCode)
+            CMB-->>S: comprobantePDF/folio
+            S->>N: enviarComprobante(cliente, comprobante)
+            N-->>C: Comprobante y confirmación
+            S->>K: registrarParaConciliacion(refPago, monto, fecha)
+        else Rechazada por emisor
+            G->>S: webhook notificaResultado(refPago=FAIL, motivo)
+            S->>N: notificarFallo(cliente, motivo y opciones)
+            N-->>C: Falla de pago
+        end
+    else Reglas NO OK (p.ej. más de una futura)
+        R-->>D: validacion=FAIL {motivo}
+        D-->>C: Mostrar rechazo y motivo (no se permite la operación)
+    end
+
+    %% (D) Conciliación diaria
+    loop Cierre diario
+        K->>G: obtenerLiquidaciones(día)
+        G-->>K: archivo de liquidación
+        K->>S: conciliar(refPago, montos, estados)
+        S-->>K: conciliado/pendiente
+    end
+
+```
+
+

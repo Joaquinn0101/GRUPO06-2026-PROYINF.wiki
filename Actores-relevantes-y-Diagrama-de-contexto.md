@@ -10,6 +10,10 @@ Persona que interactúa con la WEB/APP para simular, solicitar, aportar antecede
 - **Clave Única**: Autentica la identidad del cliente.
 - **DICOM / Equifax**: Proveen información crediticia y financiera para la evaluación de riesgo.
 
+### 3. Actores internos
+- **Analista de Crédito**: Usuario interno de la Institución. Supervisa y/o interviene en la fase de Evaluación de Riesgo para aprobar o rechazar manualmente las solicitudes que el modelo de Scoring no pudo resolver automáticamente.
+
 ## Diagrama de contexto
 
-<img width="1046" height="568" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/41f94d80-e8ef-4187-9196-23a330e22447" />
+<img width="1016" height="608" alt="Captura de pantalla 2025-10-16 210412" src="https://github.com/user-attachments/assets/0fd03b8a-60aa-442c-a86b-6ba116c88486" />
+

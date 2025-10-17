@@ -101,3 +101,52 @@ sequenceDiagram
 ```
 
 
+
+### HU 4 - Ver Historial y Estado de Solicitudes
+
+```mermaid
+
+sequenceDiagram
+    actor C as Cliente
+    participant F as Frontend (UI)
+    participant B as Backend (API)
+    participant DB as Base de Datos
+
+    C->>F: Accede al Panel de Usuario (ej. clic en "Mis Solicitudes")
+
+    alt Sesión del cliente es Válida
+        F->>B: GET /api/panel-usuario (con token de autenticación)
+        
+        par Consultas en Paralelo a la Base de Datos
+            B->>DB: SELECT * FROM solicitudes WHERE cliente_id = ?
+            DB-->>B: [solicitud1, solicitud2, ...]
+        and
+            B->>DB: SELECT * FROM ofertas_campana WHERE cliente_id = ?
+            DB-->>B: [oferta_preaprobada]
+        end
+
+        B-->>F: 200 OK {solicitudes: [...], ofertas: [...]}
+
+        note over F: El Frontend procesa los datos para construir la vista del panel.
+
+        loop por cada solicitud en la lista recibida
+            alt estado es 'Pendiente'
+                F->>C: Muestra fila con fecha de envío y estado "En Evaluación"
+            else estado es 'Aprobada' o 'Rechazada'
+                F->>C: Muestra fila con fecha de decisión y cuota estimada
+            end
+        end
+
+        opt Si existen ofertas de campaña
+            F->>C: Muestra sección destacada con monto preaprobado
+        end
+
+    else Sesión del cliente es Inválida o ha Expirado
+        F->>B: GET /api/panel-usuario (con token inválido)
+        B-->>F: 401 Unauthorized
+        F->>F: Redirige al Cliente a la página de Login
+    end
+
+```
+
+

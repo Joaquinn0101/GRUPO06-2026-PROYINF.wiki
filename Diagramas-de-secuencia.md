@@ -34,36 +34,31 @@ sequenceDiagram
 ```
 ----
 
-### HU 2 - Evaluación de Riesgo del Préstamo utilizando el modelo de Scoring
+### HU 2 - Simulación de Préstamo
 
 ```mermaid
 sequenceDiagram
-    actor C as Cliente/Solicitante
-    participant S as Sistema de Préstamos Digitales
-    participant E as Motor de Scoring
-    participant R as Motor de Reglas de Riesgo
-    participant X as DICOM/Equifax
-    participant N as Notificaciones
+    actor C as Cliente
+    participant F as Frontend (UI)
+    participant B as Backend (API del Sistema)
+    participant M as Motor de Cálculo
 
-    S->>E: ejecutarScoring(solicitudId, datos)
-    par Consulta externa
-        E->>X: consultarFinanciera(rut)
-        X-->>E: reporte
-    and Preparación de features
-        E->>E: prepararFeatures(datos, docs)
-    end
-    E-->>S: puntaje
+    C->>F: Ingresa Monto y Plazo en el formulario
+    C->>F: Hace clic en el botón "Simular"
 
-    S->>R: evaluar(puntaje, politicas)
-    R-->>S: decision {estado, umbral, motivo}
+    F->>B: POST /api/simulacion (monto, plazo)
 
-    alt Aprobada
-        S->>N: enviarAceptacion(cliente, puntaje)
-        N-->>C: notificarAceptacion
-        S->>S: habilitarPasoFirma
-    else Rechazada
-        S->>N: enviarRechazo(cliente, motivo)
-        N-->>C: notificarRechazo
+    alt Datos de entrada son inválidos (fuera de límites)
+        B-->>F: Respuesta de Error 400 ("Monto o plazo no válido")
+        F->>C: Muestra mensaje de error claro
+    else Datos de entrada son válidos
+        B->>M: calcularCuota(monto, plazo)
+        M-->>B: {cuotaMensual, costoTotal, tasaAnual}
+        B-->>F: Respuesta Exitosa 200 (cuota, CTC, TAN)
+        F->>C: Muestra la cuota mensual, Costo Total del Crédito y Tasa de Interés
+        
+        C->>F: Hace clic en el botón "Solicitar"
+        F->>F: Redirige al formulario de solicitud formal
     end
 
 ```

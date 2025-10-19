@@ -12,5 +12,5 @@ Persona que interactúa con la WEB/APP para simular, solicitar, aportar antecede
 
 
 ## Diagrama de contexto
-<img width="2440" height="1280" alt="Diagrama de contexto - hito3" src="https://github.com/user-attachments/assets/d2375487-131c-4319-8905-e1e7f2fcb019" />
+<img width="2400" height="1140" alt="Diagrama de contexto - hito3" src="https://github.com/user-attachments/assets/3bc8afbf-b320-4b44-8401-49e359a009be" />
 

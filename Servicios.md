@@ -173,9 +173,11 @@ Obtiene el resumen de la cuenta del usuario, incluyendo sus préstamos históric
 
 #### **Respuestas de Error:**
 * **401 (Unauthorized):** Si no se provee el header Authorization.
+
     { "error": "Acceso denegado. Token no proporcionado." }
 
 * **403 (Forbidden):** Si el token es inválido, está mal formado o ha expirado.
+
     { "error": "Token inválido o expirado." }
 
 ### 4. Verificación de Salud

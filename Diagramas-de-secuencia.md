@@ -148,5 +148,53 @@ sequenceDiagram
     end
 
 ```
+### HU 5 - Ver Historial y Estado de Solicitudes
 
+```mermaid
+sequenceDiagram
+    actor C as Cliente
+    participant F as Frontend (UI)
+    participant B as Backend (API)
+    participant DB as Base de Datos
 
+    note over C, DB: Flujo de Inicio de Sesión
+    C->>F: Ingresa RUT y Clave
+    C->>F: Clic en "Iniciar Sesión"
+    F->>B: POST /api/login (rut, clave)
+    
+    B->>DB: Consultar usuario por RUT
+    DB-->>B: Devuelve datos de usuario (incl. hash de clave)
+    B->>B: Valida si la clave ingresada coincide con el hash
+    
+    alt Credenciales Correctas (Login OK)
+        B->>B: Genera Token de Sesión (JWT)
+        B-->>F: 200 OK {token: "jwt...", datosUsuario}
+        F->>F: Almacena el token de forma segura (ej. cookie)
+        F->>C: Redirige al Panel Personal (/panel-usuario)
+        
+    else Credenciales Incorrectas
+        B-->>F: 401 Unauthorized ("RUT o clave inválida")
+        F->>C: Muestra mensaje de error genérico
+    end
+    
+    %% --- Separador de flujos ---
+
+    note over C, DB: Flujo de Acceso a Ruta Protegida (Sesión Activa)
+    C->>F: Accede a "Mis Solicitudes" (Ruta protegida)
+    
+    alt Sesión Válida (Token existe)
+        F->>B: GET /api/mis-solicitudes (Header: Authorization: Bearer [token])
+        B->>B: Valida firma y expiración del Token
+        B->>DB: Consultar datos (usando cliente_id del token)
+        DB-->>B: [Datos solicitados]
+        B-->>F: 200 OK {datos: [...]}
+        F->>C: Muestra la página "Mis Solicitudes"
+        
+    else Sesión Inválida (Token no existe o expiró)
+        F->>B: GET /api/mis-solicitudes (Header sin token o token inválido)
+        B-->>F: 401 Unauthorized
+        F->>F: Limpia sesión/token inválido
+        F->>C: Redirige a la página de Login
+    end
+
+```

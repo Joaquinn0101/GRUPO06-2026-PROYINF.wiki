@@ -127,7 +127,7 @@ Ejemplo: /loans/101/status
         "scoring": 75
     }
 #### **Respuestas de Error:**
-* **404 (Not Found):**Si no se encuentra un préstamo con ese id .
+* **404 (Not Found):** Si no se encuentra un préstamo con ese id .
 
     { "error": "not_found" }
 

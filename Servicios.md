@@ -131,3 +131,62 @@ Ejemplo: /loans/101/status
 
     { "error": "not_found" }
 
+### 3. Obtener Dashboard del Usuario (Protegida)
+Obtiene el resumen de la cuenta del usuario, incluyendo sus préstamos históricos y pagos pendientes.
+
+* **Método:** GET
+
+* **Ruta:** /loans/dashboard
+
+* **Autenticación:** Requerida.
+
+     * Se debe enviar un header Authorization con el token Bearer obtenido en el Login.
+
+     Ejemplo de Header: Authorization: Bearer eyJhbGciOi...[JWT_TOKEN]...
+
+#### Request Body: Ninguno
+
+#### Respuesta Exitosa (200 OK): Devuelve la información del usuario asociada al RUT del token.
+
+    {
+        "rut": "11111111-1",
+        "latest_status": "aprobada",
+        "loan_requests": [
+            {
+                "id": 101,
+                "amount": 500000,
+                "term_months": 12,
+                "status": "aprobada",
+                "created_at": "2025-11-07T14:30:00.000Z",
+                "scoring": 75
+            }
+        ],
+        "pending_payments": [
+            {
+                "loan_id": 101,
+                "amount": 41666.66,
+                "due_date": "2025-12-07"
+            }
+        ],
+        "message": "Acceso autorizado al dashboard."
+    }
+
+#### **Respuestas de Error:**
+* **401 (Unauthorized):** Si no se provee el header Authorization.
+    { "error": "Acceso denegado. Token no proporcionado." }
+
+* **403 (Forbidden):** Si el token es inválido, está mal formado o ha expirado.
+    { "error": "Token inválido o expirado." }
+
+### 4. Verificación de Salud
+Ruta de utilidad para verificar que el servicio está activo.
+
+* **Método:** GET
+* **Ruta:** /loans/health
+* **Autenticación:** No requerida.
+
+#### Respuesta Exitosa (200 OK)
+    {
+        "ok": true,
+        "scope": "loans"
+    }

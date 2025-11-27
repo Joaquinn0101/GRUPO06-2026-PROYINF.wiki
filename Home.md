@@ -11,3 +11,4 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [Evidencia proyecto base](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/tree/dev/Proyecto)
 - [Tabla de Estados](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/wiki/Tabla-de-Estados-de-HU)
 - [Servicios](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/wiki/Servicios)
+- [[Resultados finales]]

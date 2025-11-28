@@ -39,6 +39,8 @@ Crea una nueva cuenta de usuario en la base de datos.
     {
         "token": "eyJhbGciOi...[JWT_TOKEN]...",
         "user_id": 1,
+        "full_name": "Nombre Completo",  
+        "rut": "12345678-5",            
         "message": "Registro exitoso."
     }
 
@@ -67,7 +69,8 @@ Autentica a un usuario usando su RUT y contraseña.
     {
         "token": "eyJhbGciOi...[JWT_TOKEN]...",
         "user_id": 1,
-        "full_name": "Nombre Completo del Usuario"
+        "full_name": "Nombre Completo",
+        "rut": "12345678-5"
     }
 
 #### **Respuestas de Error:**

@@ -233,36 +233,41 @@ sequenceDiagram
 
 -------
 
-## HU 6 Visualización y descarga del contrato pre-aprobado
+## HU 6 - Visualización y descarga del contrato pre-aprobado
 ```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': { 'fontSize': '16px'}}}%%
 sequenceDiagram
-    participant C as Cliente
-    participant S as Sistema de Préstamos Digitales
-    participant DB as Base de Datos (Solicitudes)
+    actor C as Cliente
+    participant FE as Frontend (React/Vite)
+    participant BE as Backend (Node/Express)
+    participant DB as Base de Datos (PostgreSQL)
     participant DOC as Motor de Documentos (PDF)
 
-    Note over C, S: Precondición: La solicitud está en estado "Aprobada"
+    Note over C, FE: Precondición: La solicitud está en estado "Aprobada"
 
-    C->>S: Ingresa a etapa de Firma y hace clic en "Ver Borrador de Contrato"
-    
-    rect rgb(240, 248, 255)
-        Note right of S: Recopilación de Datos
-        S->>DB: Consulta datos de la solicitud (ID Cliente)
-        DB-->>S: Retorna: Datos Personales + Condiciones Aprobadas (Monto, Tasa, Plazo)
+    C->>FE: Hace clic en "Ver Borrador de Contrato"
+    FE->>BE: GET /loans/contract/preview/:id
+
+    rect rgb(30, 35, 40)
+        Note right of BE: Recopilación de Datos
+        BE->>DB: Consulta datos de solicitud y cliente
+        DB-->>BE: Retorna: Datos Personales + Condiciones (Monto, Tasa)
     end
 
-    rect rgb(255, 250, 240)
-        Note right of S: Generación de Archivo
-        S->>DOC: Envia datos para renderizar plantilla de Contrato
+    rect rgb(45, 50, 60)
+        Note right of BE: Generación de Archivo
+        BE->>DOC: Envía datos para renderizar plantilla
         Note over DOC: Aplica marca de agua:<br/>"BORRADOR - SIN VALIDEZ LEGAL"
-        DOC-->>S: Retorna archivo PDF generado temporales
+        DOC-->>BE: Retorna archivo PDF (Buffer/Stream)
     end
 
     alt Generación Exitosa
-        S-->>C: Descarga automática o visualización del PDF
+        BE-->>FE: 200 OK (Archivo PDF)
+        FE-->>C: Descarga automática o abre visor PDF
         C->>C: Revisa términos (Monto, Tasa, Cuota)
     else Error en Generación
-        S-->>C: Muestra mensaje "No se pudo generar el documento, intente más tarde"
+        BE-->>FE: 500 Internal Server Error
+        FE-->>C: Muestra mensaje "No se pudo generar el documento"
     end
 
 ```

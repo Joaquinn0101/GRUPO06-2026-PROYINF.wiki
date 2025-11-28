@@ -8,7 +8,7 @@ Todas las Historias de Usuario (HU1 a HU6) fueron incorporadas en el código del
 
 | Funcionalidad Principal | HU01 (Solicitud) | HU02 (Simulación) | HU03 (Pagos) | HU04 (Historial) | HU05 (Acceso) | HU06 (Contratos) | Estado de Implementación |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Simulación de Crédito** | | **X** | | | | | **Completada** |
+| **Simulación de Crédito** | | **X** | **X** | | | | **Completada** |
 | **Evaluación de Riesgo y Solicitud** | **X** | | | | | | **Completada** |
 | **Dashboard y Estado de Solicitudes** | | | | **X** | | | **Completada** |
 | **Autenticación Segura (Login)** | | | | | **X** | | **En Progreso** (>80%) |

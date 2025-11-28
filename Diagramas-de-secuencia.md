@@ -159,70 +159,73 @@ sequenceDiagram
     participant DB as Base de Datos (PostgreSQL)
 
     %% CA 1: Registro de Identidad Única
-    box rgb(240, 248, 255) Registro de Cuenta
-    User->>FE: Ingresa Datos (RUT, Nombre, Email, Pass)
-    FE->>FE: normalizeRut(rut)
-    FE->>BE: POST /loans/register {rut, email, pass...}
-    activate BE
-    BE->>BE: Zod: Valida y Limpia RUT
-    BE->>BE: bcrypt: Hashea Contraseña
-    BE->>DB: INSERT INTO users (rut, email, hash...)
-    activate DB
-    alt RUT o Email Duplicado
-        DB-->>BE: Error (Constraint Violation)
-        BE-->>FE: 409 Conflict
-        FE-->>User: Muestra "Usuario ya registrado"
-    else Éxito
-        DB-->>BE: Retorna User ID
-        BE->>BE: Genera Token JWT
-        BE-->>FE: 201 Created {token, user_data}
-    end
-    deactivate DB
-    deactivate BE
+    rect rgb(240, 248, 255)
+        note right of User: Fase 1: Registro de Cuenta
+        User->>FE: Ingresa Datos (RUT, Nombre, Email, Pass)
+        FE->>FE: normalizeRut(rut)
+        FE->>BE: POST /loans/register {rut, email, pass...}
+        activate BE
+        BE->>BE: Zod: Valida y Limpia RUT
+        BE->>BE: bcrypt: Hashea Contraseña
+        BE->>DB: INSERT INTO users (rut, email, hash...)
+        activate DB
+        alt RUT o Email Duplicado
+            DB-->>BE: Error (Constraint Violation)
+            BE-->>FE: 409 Conflict
+            FE-->>User: Muestra "Usuario ya registrado"
+        else Éxito
+            DB-->>BE: Retorna User ID
+            BE->>BE: Genera Token JWT
+            BE-->>FE: 201 Created {token, user_data}
+        end
+        deactivate DB
+        deactivate BE
     end
 
     %% CA 2: Validación de Credenciales (Login)
-    box rgb(255, 250, 240) Autenticación (Login)
-    User->>FE: Ingresa Credenciales (RUT, Pass)
-    FE->>BE: POST /loans/login {rut, pass}
-    activate BE
-    BE->>BE: Zod: Limpia RUT
-    BE->>DB: SELECT * FROM users WHERE rut = $1
-    activate DB
-    DB-->>BE: Retorna User Hash
-    deactivate DB
-    BE->>BE: bcrypt.compare(pass, hash)
-    
-    alt Credenciales Válidas
-        BE->>BE: Genera Token JWT
-        BE-->>FE: 200 OK {token, user_data}
-        FE->>FE: AuthContext: Guarda Token (LocalStorage)
-        FE->>User: Redirige a /dashboard
-    else Credenciales Inválidas
-        BE-->>FE: 401 Unauthorized
-        FE-->>User: Muestra "RUT o Clave incorrecta"
-    end
-    deactivate BE
+    rect rgb(255, 250, 240)
+        note right of User: Fase 2: Autenticación (Login)
+        User->>FE: Ingresa Credenciales (RUT, Pass)
+        FE->>BE: POST /loans/login {rut, pass}
+        activate BE
+        BE->>BE: Zod: Limpia RUT
+        BE->>DB: SELECT * FROM users WHERE rut = $1
+        activate DB
+        DB-->>BE: Retorna User Hash
+        deactivate DB
+        BE->>BE: bcrypt.compare(pass, hash)
+        
+        alt Credenciales Válidas
+            BE->>BE: Genera Token JWT
+            BE-->>FE: 200 OK {token, user_data}
+            FE->>FE: AuthContext: Guarda Token (LocalStorage)
+            FE->>User: Redirige a /dashboard
+        else Credenciales Inválidas
+            BE-->>FE: 401 Unauthorized
+            FE-->>User: Muestra "RUT o Clave incorrecta"
+        end
+        deactivate BE
     end
 
     %% CA 3 & 4: Privacidad y Visualización (Dashboard)
-    box rgb(240, 255, 240) Acceso al Espacio Personal
-    User->>FE: Intenta acceder a /dashboard
-    
-    alt Sin Token (CA 3)
-        FE->>FE: ProtectedRoute: ¿Existe Token?
-        FE-->>User: Redirige a /login
-    else Con Token (CA 4)
-        FE->>BE: GET /loans/dashboard (Header: Bearer Token)
-        activate BE
-        BE->>BE: jwt.verify(token)
-        BE->>DB: SELECT * FROM loan_requests WHERE rut = user.rut
-        activate DB
-        DB-->>BE: Lista de Solicitudes
-        deactivate DB
-        BE-->>FE: 200 OK JSON {solicitudes, pagos}
-        FE-->>User: Visualiza Historial y Estado
-    end
-    deactivate BE
+    rect rgb(240, 255, 240)
+        note right of User: Fase 3: Acceso al Espacio Personal
+        User->>FE: Intenta acceder a /dashboard
+        
+        alt Sin Token (CA 3)
+            FE->>FE: ProtectedRoute: ¿Existe Token?
+            FE-->>User: Redirige a /login
+        else Con Token (CA 4)
+            FE->>BE: GET /loans/dashboard (Header: Bearer Token)
+            activate BE
+            BE->>BE: jwt.verify(token)
+            BE->>DB: SELECT * FROM loan_requests WHERE rut = user.rut
+            activate DB
+            DB-->>BE: Lista de Solicitudes
+            deactivate DB
+            BE-->>FE: 200 OK JSON {solicitudes, pagos}
+            FE-->>User: Visualiza Historial y Estado
+        end
+        deactivate BE
     end
 ```

@@ -230,3 +230,39 @@ sequenceDiagram
         deactivate BE
     end
 ```
+
+-------
+
+## HU 6 Visualización y descarga del contrato pre-aprobado
+```mermaid
+sequenceDiagram
+    participant C as Cliente
+    participant S as Sistema de Préstamos Digitales
+    participant DB as Base de Datos (Solicitudes)
+    participant DOC as Motor de Documentos (PDF)
+
+    Note over C, S: Precondición: La solicitud está en estado "Aprobada"
+
+    C->>S: Ingresa a etapa de Firma y hace clic en "Ver Borrador de Contrato"
+    
+    rect rgb(240, 248, 255)
+        Note right of S: Recopilación de Datos
+        S->>DB: Consulta datos de la solicitud (ID Cliente)
+        DB-->>S: Retorna: Datos Personales + Condiciones Aprobadas (Monto, Tasa, Plazo)
+    end
+
+    rect rgb(255, 250, 240)
+        Note right of S: Generación de Archivo
+        S->>DOC: Envia datos para renderizar plantilla de Contrato
+        Note over DOC: Aplica marca de agua:<br/>"BORRADOR - SIN VALIDEZ LEGAL"
+        DOC-->>S: Retorna archivo PDF generado temporales
+    end
+
+    alt Generación Exitosa
+        S-->>C: Descarga automática o visualización del PDF
+        C->>C: Revisa términos (Monto, Tasa, Cuota)
+    else Error en Generación
+        S-->>C: Muestra mensaje "No se pudo generar el documento, intente más tarde"
+    end
+
+```

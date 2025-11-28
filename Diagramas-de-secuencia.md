@@ -151,6 +151,7 @@ sequenceDiagram
 ### HU 5 - Acceso Seguro y Centralizado a la Información del Cliente
 
 ```mermaid
+%%{init: {'theme': 'dark', 'themeVariables': { 'fontSize': '16px', 'fontFamily': 'arial'}}}%%
 sequenceDiagram
     autonumber
     actor User as Cliente
@@ -159,7 +160,7 @@ sequenceDiagram
     participant DB as Base de Datos (PostgreSQL)
 
     %% CA 1: Registro de Identidad Única
-    rect rgb(240, 248, 255)
+    rect rgba(255, 255, 255, 0.1)
         note right of User: Fase 1: Registro de Cuenta
         User->>FE: Ingresa Datos (RUT, Nombre, Email, Pass)
         FE->>FE: normalizeRut(rut)
@@ -183,7 +184,7 @@ sequenceDiagram
     end
 
     %% CA 2: Validación de Credenciales (Login)
-    rect rgb(255, 250, 240)
+    rect rgba(0, 255, 255, 0.05)
         note right of User: Fase 2: Autenticación (Login)
         User->>FE: Ingresa Credenciales (RUT, Pass)
         FE->>BE: POST /loans/login {rut, pass}
@@ -208,7 +209,7 @@ sequenceDiagram
     end
 
     %% CA 3 & 4: Privacidad y Visualización (Dashboard)
-    rect rgb(240, 255, 240)
+    rect rgba(0, 255, 0, 0.05)
         note right of User: Fase 3: Acceso al Espacio Personal
         User->>FE: Intenta acceder a /dashboard
         

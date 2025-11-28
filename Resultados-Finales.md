@@ -10,8 +10,8 @@ Todas las Historias de Usuario (HU1 a HU6) fueron incorporadas en el código del
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Simulación de Crédito** | | **X** | | | | | **Completada** |
 | **Evaluación de Riesgo y Solicitud** | **X** | **X** | | | | | **Completada** |
-| **Dashboard y Estado de Solicitudes** | | | | **X** | | | **Completada** |
-| **Autenticación Segura (Login)** | | | | | **X** | | **En Progreso** (>80%) |
+| **Dashboard y Estado de Solicitudes** | | | **X** | **X** | | | **Completada** |
+| **Autenticación Segura (Login)** | | | | **X** | **X** | | **En Progreso** (>80%) |
 | **Gestión y Visualización de Contratos** | | | | | | **X** | **En Progreso** (>60%) |
 | **Plataforma de Pagos Digitales** | | | **X** | | | | **En Progreso** (>50%) |
 

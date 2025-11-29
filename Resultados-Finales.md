@@ -58,4 +58,4 @@ Analizando el desarrollo del semestre, identificamos los siguientes puntos clave
 
 A continuación, presentamos el video demostrativo donde se recorre el flujo implementado en el sistema:
 
-[Video del proyecto]()
+[Video del proyecto](https://www.youtube.com/watch?v=xremdMxI9Yk)

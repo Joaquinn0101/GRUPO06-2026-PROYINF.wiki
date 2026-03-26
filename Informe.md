@@ -38,6 +38,22 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 * **Medida 3:** Buscar y probar herramientas sencillas que nos sirvan para leer los datos de las liquidaciones de sueldo (captura digital) sin tener que escribirlos a mano.
 
+---
+## Revisión de Requisitos y Estado de Avance
+
+| ID | Requisito (HU) | Estado actual | Evidencia | Comentario (Continuidad 2026) |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU01** | Solicitud de Préstamo Digital | **Implementado** | Funcionalidad completa | El flujo de registro y respuesta de admisibilidad funciona. **Nuevo Desafío:** Reemplazar el ingreso manual por **Captura Digital (OCR)** de documentos. |
+| **HU02** | Simulación de Préstamo | **Implementado** | Funcionalidad completa | El cálculo de cuotas manual es exitoso. **Nuevo Desafío:** Implementar **Modalidad Sugerida** con recomendación de monto óptimo. |
+| **HU03** | Pago de cuotas | **Parcialmente implementado** | Lógica en base de datos (>50%) | Se visualizan cuotas pero falta la conexión real a pasarelas. **Nuevo Desafío:** Aplicar **Reglas de Pago** (máx. 1 cuota futura) e integración externa. |
+| **HU04** | Ver Historial y Estado | **Implementado** | Dashboard funcional | El cliente ve sus solicitudes. **Nuevo Desafío:** Mostrar la **Probabilidad de Aprobación** generada por el nuevo motor de scoring. |
+| **HU05** | Gestión de Identidad | **Parcialmente implementado** | Login seguro (>80%) | La autenticación base funciona. **Nuevo Desafío:** Integrar **Validación Biométrica** y **Clave Única** para cumplir con el estándar 2026. |
+| **HU06** | Visualización de Contrato PDF | **Parcialmente implementado** | Identificación de aprobados (>60%) | La lógica de selección existe. **Nuevo Desafío:** Lograr la generación dinámica del PDF final y habilitar la **Firma Digital**. |
+
+---
+
+
+
 ## Análisis del cumplimiento de los objetivos
 
 Al contrastar los objetivos definidos al inicio del proyecto en el semestre 2025-2 con el estado actual de nuestro sistema, podemos concluir que el prototipo responde adecuadamente al propósito principal: digitalizar y facilitar las operaciones bancarias clave para los clientes. Como se evidencia en el prototipo funcional, el sistema ya permite simular préstamos con cálculos precisos, gestionar solicitudes formales, firmar contratos digitalmente y realizar el pago de cuotas de manera simulada. Si bien existen aspectos técnicos por perfeccionar en el lado del servidor, el núcleo del modelo de negocio planteado en los requisitos ha sido implementado con éxito y demuestra ser una solución viable e intuitiva para el usuario final.

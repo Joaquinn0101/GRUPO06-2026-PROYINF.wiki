@@ -31,6 +31,13 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Estado Objetivo:** Direccionado
 * **Justificación:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
 
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** Hacer una lista en un archivo de texto o en el GitHub con los pasos que debe seguir el usuario para usar el nuevo simulador (por ejemplo: 1. Ingresa sueldo, 2. Ingresa antigüedad, 3. Recibe oferta).
+
+* **Medida 2:**Realizar una reunión de equipo para revisar las 6 Historias de Usuario actuales y decidir cuáles necesitan ajustes para cumplir con el nuevo desafío de 2026.
+
+* **Medida 3:** Buscar y probar herramientas sencillas que nos sirvan para leer los datos de las liquidaciones de sueldo (captura digital) sin tener que escribirlos a mano.
+
 ## Análisis del cumplimiento de los objetivos
 
 Al contrastar los objetivos definidos al inicio del proyecto en el semestre 2025-2 con el estado actual de nuestro sistema, podemos concluir que el prototipo responde adecuadamente al propósito principal: digitalizar y facilitar las operaciones bancarias clave para los clientes. Como se evidencia en el prototipo funcional, el sistema ya permite simular préstamos con cálculos precisos, gestionar solicitudes formales, firmar contratos digitalmente y realizar el pago de cuotas de manera simulada. Si bien existen aspectos técnicos por perfeccionar en el lado del servidor, el núcleo del modelo de negocio planteado en los requisitos ha sido implementado con éxito y demuestra ser una solución viable e intuitiva para el usuario final.

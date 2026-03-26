@@ -2,7 +2,7 @@
 
 En esta sección se detallan los Alphas que el equipo ha identificado para el avance del proyecto, junto con las acciones concretas para alcanzar su siguiente estado de madurez.
 
-### Alpha 1: [Sistema del Software]
+### Alpha 1: Sistema del Software
 * **Estado Actual:** Demostrable
 * **Estado Objetivo:** Utilizable
 * **Justificación de Prioridad:** Actualmente contamos con un prototipo funcional del frontend que demuestra las lógicas de simulación y pago. Es prioritario avanzar hacia un sistema que sea utilizable operando con datos persistentes y un backend robusto.

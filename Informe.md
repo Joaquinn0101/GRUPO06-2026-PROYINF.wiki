@@ -16,7 +16,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ### Alpha 2: Trabajo
 * **Estado Actual:** Preparado
-* **Estado Objetivo:** Iniciado (o Bajo Control)
+* **Estado Objetivo:** Iniciado
 * **Justificación de Prioridad:** Para cumplir con los plazos del semestre, es necesario tener un control estricto de las tareas restantes, asegurando que la carga se distribuya equitativamente y el progreso sea visible para todos.
 
 **Medidas concretas y operacionales a implementar:**

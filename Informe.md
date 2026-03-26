@@ -39,6 +39,33 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Medida 3:** Buscar y probar herramientas sencillas que nos sirvan para leer los datos de las liquidaciones de sueldo (captura digital) sin tener que escribirlos a mano.
 
 ---
+
+### Alpha 4: Oportunidad
+* **Estado Actual:** 
+* **Estado Objetivo:** 
+* **Justificación:** 
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** 
+
+* **Medida 2:** 
+
+* **Medida 3:** 
+
+---
+
+### Alpha 5: 
+* **Estado Actual:** 
+* **Estado Objetivo:** 
+* **Justificación:** 
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** 
+
+* **Medida 2:** 
+
+* **Medida 3:** 
+
+
+---
 ## Revisión de Requisitos y Estado de Avance
 
 | ID | Requisito (HU) | Estado actual | Evidencia | Comentario (Continuidad 2026) |

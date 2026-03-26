@@ -23,3 +23,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Medida 1:** Desglosar las Historias de Usuario restantes y las tareas técnicas (como la creación de las tablas de la base de datos) en un tablero Kanban de GitHub Projects.
 * **Medida 2:** Realizar reuniones de sincronización cortas por Discord dos veces a la semana para actualizar el estado del tablero y reportar bloqueos.
 * **Medida 3:** Asignar responsables directos y fechas límite a cada "tarjeta" del tablero Kanban para evitar la dilución de responsabilidades.
+<img width="812" height="522" alt="alphas" src="https://github.com/user-attachments/assets/807dc997-e77c-4e56-af68-8a19697404c9" />
+
+
+

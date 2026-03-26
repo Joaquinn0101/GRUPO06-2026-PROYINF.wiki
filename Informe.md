@@ -64,6 +64,32 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 * **Medida 3:** 
 
+---
+
+### Alpha 6: 
+* **Estado Actual:** 
+* **Estado Objetivo:** 
+* **Justificación:** 
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** 
+
+* **Medida 2:** 
+
+* **Medida 3:** 
+
+
+---
+
+### Alpha 7: 
+* **Estado Actual:** 
+* **Estado Objetivo:** 
+* **Justificación:** 
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** 
+
+* **Medida 2:** 
+
+* **Medida 3:** 
 
 ---
 ## Revisión de Requisitos y Estado de Avance

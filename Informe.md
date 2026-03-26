@@ -19,15 +19,17 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Estado Objetivo:** Iniciado
 * **Justificación de Prioridad:** Para cumplir con los plazos del semestre, es necesario tener un control estricto de las tareas restantes, asegurando que la carga se distribuya equitativamente y el progreso sea visible para todos.
 
-### Alpha 3: Requisitos
-* **Estado Actual:** Aceptable
-* **Estado Objetivo:** Direccionado
-* **Justificación:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
-
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Desglosar las Historias de Usuario y las funcionalidades faltantes creando "Issues" individuales dentro de nuestro repositorio en GitHub, para tener un registro claro de lo que se debe programar.
 * **Medida 2:** Utilizar el servidor de Discord del curso o nuestro chat grupal para realizar reportes de avance rápidos, dejando por escrito qué logró hacer cada integrante y si existe algún bloqueo técnico.
 * **Medida 3:** Asignar un responsable directo y una fecha de entrega estimada a cada requerimiento documentado en GitHub, evitando así la dilución de responsabilidades y asegurando un avance continuo.
+
+---
+
+### Alpha 3: Requisitos
+* **Estado Actual:** Aceptable
+* **Estado Objetivo:** Direccionado
+* **Justificación:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
 
 ## Análisis del cumplimiento de los objetivos
 

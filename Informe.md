@@ -1,0 +1,25 @@
+## 2. Alphas Prioritarios y Medidas Operacionales
+
+En esta sección se detallan los Alphas que el equipo ha identificado para el avance del proyecto, junto con las acciones concretas para alcanzar su siguiente estado de madurez.
+
+### Alpha 1: [Sistema del Software]
+* **Estado Actual:** Demostrable
+* **Estado Objetivo:** Utilizable
+* **Justificación de Prioridad:** Actualmente contamos con un prototipo funcional del frontend que demuestra las lógicas de simulación y pago. Es prioritario avanzar hacia un sistema que sea utilizable operando con datos persistentes y un backend robusto.
+
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** Configurar y levantar la base de datos junto con el backend utilizando contenedores Docker para estandarizar el entorno de desarrollo local de todos los integrantes del equipo.
+* **Medida 2:** Conectar los formularios del frontend (simulador de préstamos y portal de pagos) con las API correspondientes para que las solicitudes queden registradas de forma persistente.
+* **Medida 3:** Implementar los algoritmos de validación de saldos y autenticación de credenciales en el lado del servidor para garantizar la seguridad de la plataforma bancaria.
+
+---
+
+### Alpha 2: Trabajo
+* **Estado Actual:** Preparado
+* **Estado Objetivo:** Iniciado (o Bajo Control)
+* **Justificación de Prioridad:** Para cumplir con los plazos del semestre, es necesario tener un control estricto de las tareas restantes, asegurando que la carga se distribuya equitativamente y el progreso sea visible para todos.
+
+**Medidas concretas y operacionales a implementar:**
+* **Medida 1:** Desglosar las Historias de Usuario restantes y las tareas técnicas (como la creación de las tablas de la base de datos) en un tablero Kanban de GitHub Projects.
+* **Medida 2:** Realizar reuniones de sincronización cortas por Discord dos veces a la semana para actualizar el estado del tablero y reportar bloqueos.
+* **Medida 3:** Asignar responsables directos y fechas límite a cada "tarjeta" del tablero Kanban para evitar la dilución de responsabilidades.

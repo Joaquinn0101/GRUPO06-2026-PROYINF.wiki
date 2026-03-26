@@ -1,4 +1,4 @@
-## 2. Alphas Prioritarios y Medidas Operacionales
+## 1. Alphas Prioritarios y Medidas Operacionales
 
 En esta sección se detallan los Alphas que el equipo ha identificado para el avance del proyecto, junto con las acciones concretas para alcanzar su siguiente estado de madurez.
 

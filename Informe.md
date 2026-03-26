@@ -1,4 +1,4 @@
-## 1. Alphas Prioritarios y Medidas Operacionales
+## Alphas Prioritarios y Medidas Operacionales
 
 En esta sección se detallan los Alphas que el equipo ha identificado para el avance del proyecto, junto con las acciones concretas para alcanzar su siguiente estado de madurez.
 
@@ -24,7 +24,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Medida 2:** Utilizar el servidor de Discord del curso o nuestro chat grupal para realizar reportes de avance rápidos, dejando por escrito qué logró hacer cada integrante y si existe algún bloqueo técnico.
 * **Medida 3:** Asignar un responsable directo y una fecha de entrega estimada a cada requerimiento documentado en GitHub, evitando así la dilución de responsabilidades y asegurando un avance continuo.
 
-## 4. Análisis del cumplimiento de los objetivos
+## Análisis del cumplimiento de los objetivos
 
 Al contrastar los objetivos definidos al inicio del proyecto en el semestre 2025-2 con el estado actual de nuestro sistema, podemos concluir que el prototipo responde adecuadamente al propósito principal: digitalizar y facilitar las operaciones bancarias clave para los clientes. Como se evidencia en el prototipo funcional, el sistema ya permite simular préstamos con cálculos precisos, gestionar solicitudes formales, firmar contratos digitalmente y realizar el pago de cuotas de manera simulada. Si bien existen aspectos técnicos por perfeccionar en el lado del servidor, el núcleo del modelo de negocio planteado en los requisitos ha sido implementado con éxito y demuestra ser una solución viable e intuitiva para el usuario final.
 

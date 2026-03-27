@@ -53,8 +53,8 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 5: Formado
-* **Estado Actual:** 
+### Alpha 5: Equipo / (Team)
+* **Estado Actual:** Formado
 * **Estado Objetivo:** Colaborando
 * **Justificación:** El equipo ya tiene la experiencia de haber trabajado juntos en el semestre 2025-2. Sin embargo, para este nuevo semestre se ha incorporado un nuevo integrante, lo que sitúa al equipo en una fase de re-adaptación. El objetivo es lograr una colaboración donde el nuevo miembro se integre totalmente y todos estemos alineados con los objetivos de 2026-1.
 

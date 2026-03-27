@@ -53,16 +53,16 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 5: 
+### Alpha 5: Formado
 * **Estado Actual:** 
-* **Estado Objetivo:** 
-* **Justificación:** 
+* **Estado Objetivo:** Colaborando
+* **Justificación:** El equipo ya tiene la experiencia de haber trabajado juntos en el semestre 2025-2. Sin embargo, para este nuevo semestre se ha incorporado un nuevo integrante, lo que sitúa al equipo en una fase de re-adaptación. El objetivo es lograr una colaboración donde el nuevo miembro se integre totalmente y todos estemos alineados con los objetivos de 2026-1.
 **Medidas concretas y operacionales a implementar:**
-* **Medida 1:** 
+* **Medida 1:** Mostrarle al nuevo compañero cómo funciona el código que ya tenemos hecho y ayudarle a instalar los programas necesarios (como Docker) en su computador.
 
-* **Medida 2:** 
+* **Medida 2:** Juntarnos por Discord o en la universidad para revisar que todos estemos avanzando al mismo ritmo y que nadie se quede atrasado con sus tareas.
 
-* **Medida 3:** 
+* **Medida 3:** Hacer una reunión corta para que el nuevo integrante nos dé su opinión sobre cómo mejorar el diseño de las nuevas pantallas del simulador y el OCR.
 
 ---
 

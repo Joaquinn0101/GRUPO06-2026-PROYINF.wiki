@@ -5,7 +5,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 ### Alpha 1: Sistema del Software
 * **Estado Actual:** Demostrable
 * **Estado Objetivo:** Utilizable
-* **Justificación de Prioridad:** Actualmente contamos con un prototipo funcional del frontend que demuestra las lógicas de simulación y pago. Es prioritario avanzar hacia un sistema que sea utilizable operando con datos persistentes y un backend robusto.
+* **Justificación:** Actualmente contamos con un prototipo funcional del frontend que demuestra las lógicas de simulación y pago. Es prioritario avanzar hacia un sistema que sea utilizable operando con datos persistentes y un backend robusto.
 
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Configurar y levantar la base de datos junto con el backend utilizando contenedores Docker para estandarizar el entorno de desarrollo local de todos los integrantes del equipo.
@@ -29,7 +29,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 ### Alpha 3: Requisitos [Prioritario]
 * **Estado Actual:** Aceptable
 * **Estado Objetivo:** Direccionado
-* **Justificación:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
+* **Justificación de Prioridad:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
 
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Hacer una lista en un archivo de texto o en el GitHub con los pasos que debe seguir el usuario para usar el nuevo simulador (por ejemplo: 1. Ingresa sueldo, 2. Ingresa antigüedad, 3. Recibe oferta).
@@ -43,7 +43,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 ### Alpha 4: Oportunidad (Área del Cliente)
 * **Estado Actual:** Valor Establecido
 * **Estado Objetivo:** Viable
-* **Justificación:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
+* **Justificación de Prioridad:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
 
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Realizar un análisis técnico para validar la viabilidad de integrar el Modelo de Scoring con fuentes de datos externas (ej. DICOM o Equifax) para lograr la automatización de las evaluaciones. 

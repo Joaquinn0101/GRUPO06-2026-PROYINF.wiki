@@ -44,6 +44,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Estado Actual:** Valor Establecido
 * **Estado Objetivo:** Viable
 * **Justificación:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
+
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Realizar un análisis técnico para validar la viabilidad de integrar el Modelo de Scoring con fuentes de datos externas (ej. DICOM o Equifax) para lograr la automatización de las evaluaciones. 
 

@@ -88,11 +88,11 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Justificación:** Actualmente, la forma de trabajo se encuentra En Uso, demostrando capacidad operativa y adaptabilidad ante cambios de escala. Para evolucionar hacia un estado Ajustado, el equipo se enfocará en estandarizar los criterios de finalización de tareas y optimizar los canales de comunicación, asegurando que el proceso sea eficiente y escalable para el resto del desarrollo.
 
 **Medidas concretas y operacionales a implementar:**
-* **Medida 1:** 
+* **Medida 1:** Destinar un espacio de tiempo (por ejemplo, el inicio de cada semana) para limpiar código redundante, optimizar consultas a la base de datos o mejorar la estructura de componentes en React.
 
-* **Medida 2:** 
+* **Medida 2:** Implementar un paso obligatorio antes de cerrar un Issue en GitHub: al menos un compañero distinto al autor debe revisar el código y dar su aprobación.
 
-* **Medida 3:** 
+* **Medida 3:** Asegurar que todos los integrantes del equipo utilicen la misma configuración de contenedores Docker para ejecutar el proyecto (React, Vite, Node).
 
 ---
 ## Revisión de Requisitos y Estado de Avance

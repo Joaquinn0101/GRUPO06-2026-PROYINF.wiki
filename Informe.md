@@ -68,17 +68,17 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 6: 
-* **Estado Actual:** 
-* **Estado Objetivo:** 
-* **Justificación:** 
+### Alpha 6: Interesados (Stakeholders)
+* **Estado Actual:** Involucrados
+* **Estado Objetivo:** En Acuerdo 
+* **Justificación:** La institución bancaria ya definió las reglas de negocio para 2026-1. Nuestro desafío ahora es asegurar que el usuario final comprenda cómo utilizar las nuevas funciones (subir liquidaciones y recibir ofertas automáticas) de forma fluida y sin confusiones en el proceso digital.
+
 **Medidas concretas y operacionales a implementar:**
-* **Medida 1:** 
+* **Medida 1:** Vamos a recorrer el sistema como si fuéramos un cliente real, desde que entra a la web hasta que ve su oferta final. El objetivo es detectar cualquier paso confuso o error de navegación que le quite rapidez al proceso.
 
-* **Medida 2:** 
+* **Medida 2:** Vamos a escribir mensajes cortos y claros en la pantalla de carga para que el usuario sepa exactamente qué foto o PDF de su liquidación debe subir. Esto evita que el sistema falle por subir documentos equivocados.
 
-* **Medida 3:** 
-
+* **Medida 3:** Vamos a aprovechar que tenemos un integrante nuevo en el equipo para que use el simulador sin que le expliquemos nada. Su primera impresión es importante para encontrar detalles que nosotros ya no vemos por estar familiarizados con el código.
 
 ---
 

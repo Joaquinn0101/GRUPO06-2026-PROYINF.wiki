@@ -40,10 +40,10 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 4: Oportunidad (Área del Cliente)
+### Alpha 4: Oportunidad 
 * **Estado Actual:** Valor Establecido
 * **Estado Objetivo:** Viable
-* **Justificación de Prioridad:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
+* **Justificación:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
 
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Realizar un análisis técnico para validar la viabilidad de integrar el Modelo de Scoring con fuentes de datos externas (ej. DICOM o Equifax) para lograr la automatización de las evaluaciones. 
@@ -57,7 +57,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 ### Alpha 5: Equipo / (Team) [Prioritario]
 * **Estado Actual:** Formado
 * **Estado Objetivo:** Colaborando
-* **Justificación:** El equipo ya tiene la experiencia de haber trabajado juntos en el semestre 2025-2. Sin embargo, para este nuevo semestre se ha incorporado un nuevo integrante, lo que sitúa al equipo en una fase de re-adaptación. El objetivo es lograr una colaboración donde el nuevo miembro se integre totalmente y todos estemos alineados con los objetivos de 2026-1.
+* **Justificación de Prioridad:** El equipo ya tiene la experiencia de haber trabajado juntos en el semestre 2025-2. Sin embargo, para este nuevo semestre se ha incorporado un nuevo integrante, lo que sitúa al equipo en una fase de re-adaptación. El objetivo es lograr una colaboración donde el nuevo miembro se integre totalmente y todos estemos alineados con los objetivos de 2026-1.
 
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** Mostrarle al nuevo compañero cómo funciona el código que ya tenemos hecho y ayudarle a instalar los programas necesarios (como Docker) en su computador.

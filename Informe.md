@@ -14,7 +14,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 2: Trabajo
+### Alpha 2: Trabajo [Prioritario]
 * **Estado Actual:** Preparado
 * **Estado Objetivo:** Iniciado
 * **Justificación de Prioridad:** Para cumplir con los plazos del semestre, es necesario tener un control estricto de las tareas restantes, asegurando que la carga se distribuya equitativamente y el progreso sea visible para todos.
@@ -26,7 +26,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 3: Requisitos
+### Alpha 3: Requisitos [Prioritario]
 * **Estado Actual:** Aceptable
 * **Estado Objetivo:** Direccionado
 * **Justificación:** El proyecto ha superado las fases de concepción y coherencia, y cuenta con un nivel de detalle que permite la implementación, pero aún no puede considerarse totalmente "Direccionado"
@@ -54,7 +54,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 5: Equipo / (Team)
+### Alpha 5: Equipo / (Team) [Prioritario]
 * **Estado Actual:** Formado
 * **Estado Objetivo:** Colaborando
 * **Justificación:** El equipo ya tiene la experiencia de haber trabajado juntos en el semestre 2025-2. Sin embargo, para este nuevo semestre se ha incorporado un nuevo integrante, lo que sitúa al equipo en una fase de re-adaptación. El objetivo es lograr una colaboración donde el nuevo miembro se integre totalmente y todos estemos alineados con los objetivos de 2026-1.

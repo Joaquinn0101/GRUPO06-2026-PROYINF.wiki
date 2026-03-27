@@ -40,16 +40,16 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 4: Oportunidad
-* **Estado Actual:** 
-* **Estado Objetivo:** 
-* **Justificación:** 
+### Alpha 4: Oportunidad (Área del Cliente)
+* **Estado Actual:** Valor Establecido
+* **Estado Objetivo:** Viable
+* **Justificación:** La institución financiera enfrenta un escenario de rentabilidad decreciente y pérdida de participación de mercado frente a competidores que ofrecen aprobaciones en menos de 24 horas. El proyecto base de 2025-2 estableció el valor de la oportunidad al implementar con éxito un núcleo operativo 100% digital y funcional, confirmando que la solución tecnológica ataca directamente los altos costos de producción actuales.
 **Medidas concretas y operacionales a implementar:**
-* **Medida 1:** 
+* **Medida 1:** Realizar un análisis técnico para validar la viabilidad de integrar el Modelo de Scoring con fuentes de datos externas (ej. DICOM o Equifax) para lograr la automatización de las evaluaciones. 
 
-* **Medida 2:** 
+* **Medida 2:** Diseñar el nuevo modelo de datos para la "Simulación Predictiva", definiendo las variables críticas (remuneración, antigüedad laboral, deuda total) necesarias para que el sistema sugiera el monto óptimo.
 
-* **Medida 3:** 
+* **Medida 3:** Evaluar y seleccionar una API de reconocimiento óptico (OCR) que permita la captura digital de antecedentes desde documentos formales, reduciendo el ingreso manual y los errores de digitación.
 
 ---
 

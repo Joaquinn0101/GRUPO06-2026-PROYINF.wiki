@@ -82,7 +82,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 
 ---
 
-### Alpha 7: 
+### Alpha 7: Forma de Trabajo
 * **Estado Actual:** 
 * **Estado Objetivo:** 
 * **Justificación:** 

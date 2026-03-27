@@ -86,6 +86,7 @@ En esta sección se detallan los Alphas que el equipo ha identificado para el av
 * **Estado Actual:** En Uso
 * **Estado Objetivo:** Ajustada
 * **Justificación:** Actualmente, la forma de trabajo se encuentra En Uso, demostrando capacidad operativa y adaptabilidad ante cambios de escala. Para evolucionar hacia un estado Ajustado, el equipo se enfocará en estandarizar los criterios de finalización de tareas y optimizar los canales de comunicación, asegurando que el proceso sea eficiente y escalable para el resto del desarrollo.
+
 **Medidas concretas y operacionales a implementar:**
 * **Medida 1:** 
 

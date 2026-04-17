@@ -1,4 +1,4 @@
-# 10. Estimación y Gestión del Proyecto
+# Estimacion y Gestion del Proyecto
 
 El objetivo de esta sección es definir la escala de **Story Points** utilizada por el equipo y aplicarla para estimar el esfuerzo de las nuevas Historias de Usuario (HUs) definidas para este hito. Adicionalmente, se detalla la justificación de la HU priorizada para el MVP, su descomposición en tareas y el registro del trabajo realizado.
 

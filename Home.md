@@ -13,4 +13,4 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [Servicios](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/wiki/Servicios)
 - [[Resultados finales]]
 - [Informe](https://github.com/Joaquinn0101/GRUPO06-2025-PROYINF/wiki/Informe)
-* [[10. Estimación y Gestión del Proyecto]]
+* [10. Gestión de Proyecto](10.-Estimación-y-Gestión-del-Proyecto)

@@ -27,3 +27,23 @@ Para armar nuestro primer prototipo funcional (MVP) en este hito, decidimos enfo
 
 * **¿Por qué le dimos prioridad?**
   Básicamente porque es la base de todo el sistema. Antes de ponernos a programar cosas más complejas como el lector automático (OCR) o el simulador, necesitamos asegurar lo más urgente: que el ejecutivo del banco tenga una pantalla donde pueda revisar los documentos que sube el cliente y decidir si aprueba o rechaza el préstamo. Sin esta herramienta, el flujo simplemente se queda estancado y no hay préstamo.
+
+* **Desglose de tareas:**
+  Para lograr que esta historia funcione, dividimos el trabajo de la siguiente manera:
+  1. Armar la pantalla principal (Dashboard) visual que usará el ejecutivo.
+  2. Hacer la conexión en el backend para consultar y mostrar la lista de solicitudes que están pendientes.
+  3. Programar la lógica de los botones "Aprobar" y "Rechazar" para que guarden la decisión final en la base de datos.
+  4. Agregar un visor en la misma pantalla para que el ejecutivo pueda leer los PDFs o fotos que sube el cliente sin tener que descargarlos.
+---
+
+## 10.3. Registro de Trabajo
+
+| Integrante | Rol / Tarea Principal | Tiempo (HH:MM) |
+| :--- | :--- | :---: |
+| **Byron Agurto** | Desarrollo Core: Implementación lógica de aprobación y DB | 05:30 |
+| **Joaquín Torres** | Backend: Endpoints de consulta y gestión de solicitudes | 04:30 |
+| **Bianca León** | Gestión: Tablero de Alcance y Estructuración de la Wiki | 03:00 |
+| **Diego Villanueva** | Requisitos: Definición de HUs, Criterios y Estimaciones | 02:30 |
+| **Martín Layseca** | Artefactos: Actualización de Diagramas y Modelo de Dominio | 02:30 |
+
+> **Nota sobre la incorporación del código:** El desarrollo correspondiente a la HU07 ya fue codificado, testeado e integrado exitosamente en la rama principal de nuestro repositorio, formando parte del MVP funcional de la plataforma.

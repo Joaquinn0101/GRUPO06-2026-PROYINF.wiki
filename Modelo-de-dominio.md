@@ -1,3 +1,11 @@
+# Justificacion de Cambios 
+
+1. Inclusión de AntecedentesFinancieros: Se creó esta nueva entidad asociada al Cliente para persistir los datos manuales (ingreso, antigüedad, deudas) necesarios para que el motor inteligente pueda generar ofertas sugeridas.
+
+2. Modificación de Simulacion: Se agregó el atributo probabilidadAprobacion, ya que el nuevo flujo exige mostrar al cliente sus posibilidades de éxito antes de cursar la solicitud formal.
+
+3. Inclusión de DocumentoSolicitud: A diferencia del contrato final, el nuevo requerimiento de captura digital (OCR) exige que los clientes suban documentos de respaldo (liquidaciones, cédula). Se creó esta clase para trazar el archivo y su estadoOCR (pendiente, extraído o fallido) dentro del flujo de la Solicitud.
+
 # Modelo de dominio
 
 ```mermaid

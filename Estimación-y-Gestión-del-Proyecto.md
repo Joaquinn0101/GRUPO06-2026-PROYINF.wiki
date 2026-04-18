@@ -23,27 +23,28 @@ Se utiliza la **Secuencia de Fibonacci (1, 2, 3, 5, 8)** como unidad de medida (
 
 ## 10.2. Desarrollo de Código (HU Seleccionada)
 
-Para armar nuestro primer prototipo funcional (MVP) en este hito, decidimos enfocarnos en la **HU07: Panel de Administración y Revisión de Documentos**.
+Para armar nuestro primer prototipo funcional (MVP) en este hito, decidimos enfocarnos en la **HU10: Oferta de Simulación Personalizada y Probabilidad de Aprobación**.
 
 * **¿Por qué le dimos prioridad?**
-  Básicamente porque es la base de todo el sistema. Antes de ponernos a programar cosas más complejas como el lector automático (OCR) o el simulador, necesitamos asegurar lo más urgente: que el ejecutivo del banco tenga una pantalla donde pueda revisar los documentos que sube el cliente y decidir si aprueba o rechaza el préstamo. Sin esta herramienta, el flujo simplemente se queda estancado y no hay préstamo.
+  Básicamente porque es la funcionalidad que aporta más valor directo al cliente y hace que nuestro sistema destaque de un banco tradicional. En lugar de que el usuario mande solicitudes a ciegas y sea rechazado, el simulador actúa de forma proactiva: le dice de antemano qué monto y plazo son viables según su sueldo y deudas reales. Esto mejora radicalmente la experiencia del usuario (cero frustración) y, de paso, le ahorra al banco la carga de revisar solicitudes inviables.
 
 * **Desglose de tareas:**
-  Para lograr que esta historia funcione, dividimos el trabajo de la siguiente manera:
-  1. Armar la pantalla principal (Dashboard) visual que usará el ejecutivo.
-  2. Hacer la conexión en el backend para consultar y mostrar la lista de solicitudes que están pendientes.
-  3. Programar la lógica de los botones "Aprobar" y "Rechazar" para que guarden la decisión final en la base de datos.
-  4. Agregar un visor en la misma pantalla para que el ejecutivo pueda leer los PDFs o fotos que sube el cliente sin tener que descargarlos.
+  Para lograr que este simulador dinámico funcione, dividimos el trabajo de la siguiente manera:
+  1. Diseñar y maquetar la vista del simulador (Frontend) incorporando los *sliders* (deslizadores) para que el cliente ingrese su remuneración, antigüedad, deudas y modifique las cuotas.
+  2. Desarrollar el motor matemático en el backend (el algoritmo) que calcula el riesgo y define la probabilidad de aprobación en base a esos parámetros financieros.
+  3. Programar la conexión en tiempo real para que, cada vez que el usuario mueva un *slider* en la pantalla, el sistema recalcule y actualice dinámicamente el porcentaje de aprobación sin tener que recargar la página.
+  4. Implementar la lógica para que el sistema despliegue automáticamente una "oferta sugerida óptima" si lo que pide el cliente inicialmente tiene baja probabilidad.
+
 ---
 
 ## 10.3. Registro de Trabajo
 
 | Integrante | Rol / Tarea Principal | Tiempo (HH:MM) |
 | :--- | :--- | :---: |
-| **Byron Agurto** | Desarrollo Core: Implementación lógica de aprobación y DB | 05:30 |
-| **Joaquín Torres** | Backend: Endpoints de consulta y gestión de solicitudes | 04:30 |
-| **Bianca León** | Gestión: Tablero de Alcance y Estructuración de la Wiki | 03:00 |
-| **Diego Villanueva** | Requisitos: Definición de HUs, Criterios y Estimaciones | 02:30 |
-| **Martín Layseca** | Artefactos: Actualización de Diagramas y Modelo de Dominio | 02:30 |
+| **Byron Agurto** | Desarrollo Core: Algoritmo de probabilidad y lógica Backend | 06:00 |
+| **Joaquín Torres** | Integración: Conexión dinámica Frontend-Backend y Endpoints | 04:30 |
+| **Martín Layseca** | Frontend: Interfaz gráfica del simulador y actualización de diagramas | 03:30 |
+| **Bianca León** | Gestión: Tablero de Alcance, control de calidad y estructura Wiki | 03:00 |
+| **Diego Villanueva** | Requisitos: Levantamiento de HUs, criterios de aceptación y estimaciones | 02:30 |
 
-> **Nota sobre la incorporación del código:** El desarrollo correspondiente a la HU07 ya fue codificado, testeado e integrado exitosamente en la rama principal de nuestro repositorio, formando parte del MVP funcional de la plataforma.
+> **Nota sobre la incorporación del código:** El desarrollo correspondiente al simulador interactivo de la HU10 ya fue codificado, testeado e integrado exitosamente en la rama principal (`main`/`dev`) de nuestro repositorio, formando el núcleo del MVP funcional de la plataforma.

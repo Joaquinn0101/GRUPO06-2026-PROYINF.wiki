@@ -100,7 +100,7 @@ flowchart TD
     Pasarelas -- "Notifica Pagos" --> Sistema
     Cliente -- "Paga Cuota" --> Pasarelas
 
-    %% Estilos Minimalistas y Seguros (Fondo blanco, texto negro)
+    %% Estilos Minimalistas y Seguros 
     style Sistema fill:#ffffff,stroke:#0d47a1,stroke-width:4px,color:#000000
     style Usuarios fill:#ffffff,stroke:#1565c0,stroke-width:2px,color:#000000
     style Seguridad fill:#ffffff,stroke:#006064,stroke-width:2px,color:#000000

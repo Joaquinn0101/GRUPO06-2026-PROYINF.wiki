@@ -54,7 +54,7 @@ flowchart TD
     %% Grupo de Usuarios
     subgraph Usuarios ["Capa de Interacción (Usuarios)"]
         Cliente(("Cliente\n(Persona Natural)"))
-        Ejecutivo(("Ejecutivo\n(Aprobador)"))
+        Ejecutivo(("Ejecutivo\n(Validador)"))
     end
 
     %% Sistema Central
@@ -91,16 +91,16 @@ flowchart TD
     Sistema -- "5. Gestiona Firma" --> eCert
     eCert -.-> Cliente
     
-    %% Interacciones del Ejecutivo
-    Ejecutivo -- "Revisa Respaldos" --> Sistema
-    Sistema -- "Entrega Excepciones" --> Ejecutivo
+    %% Interacciones del Ejecutivo (CORREGIDO)
+    Ejecutivo -- "Audita firmas y\nrevisa fallos de OCR" --> Sistema
+    Sistema -- "Deriva excepciones y\ncasos dudosos" --> Ejecutivo
     
     %% Interacciones de Dinero
     Sistema -- "6. Ordena Desembolso" --> BancoExt
     Pasarelas -- "Notifica Pagos" --> Sistema
     Cliente -- "Paga Cuota" --> Pasarelas
 
-    %% Estilos Minimalistas y Seguros 
+    %% Estilos Minimalistas y Seguros (Fondo blanco, texto negro)
     style Sistema fill:#ffffff,stroke:#0d47a1,stroke-width:4px,color:#000000
     style Usuarios fill:#ffffff,stroke:#1565c0,stroke-width:2px,color:#000000
     style Seguridad fill:#ffffff,stroke:#006064,stroke-width:2px,color:#000000

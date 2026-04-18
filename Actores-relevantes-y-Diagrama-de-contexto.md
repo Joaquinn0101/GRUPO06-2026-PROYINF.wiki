@@ -48,6 +48,6 @@ Seguridad de Grado Bancario: Se añaden la Biometría Facial y la Clave Única c
 Autogestión Inteligente: La interacción proactiva con el sistema de Scoring permite que el actor Cliente reciba recomendaciones dinámicas en lugar de solo cálculos estáticos, mejorando la satisfacción y la tasa de aprobación.
 
 ## Diagrama de contexto
-<img width="8192" height="2943" alt="Diagrama de contexto - hito2_2026" src="https://github.com/user-attachments/assets/e766c0e2-a866-4b67-9886-779e0513527e" />
+<img width="100%" alt="Diagrama de contexto - hito2_2026" src="https://github.com/user-attachments/assets/e766c0e2-a866-4b67-9886-779e0513527e" />
 
 

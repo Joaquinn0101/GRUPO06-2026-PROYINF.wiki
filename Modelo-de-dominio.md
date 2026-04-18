@@ -1,4 +1,4 @@
-# Justificacion de Cambios 
+# Justificación de Cambios 
 
 1. Inclusión de AntecedentesFinancieros: Se creó esta nueva entidad asociada al Cliente para persistir los datos manuales (ingreso, antigüedad, deudas) necesarios para que el motor inteligente pueda generar ofertas sugeridas.
 

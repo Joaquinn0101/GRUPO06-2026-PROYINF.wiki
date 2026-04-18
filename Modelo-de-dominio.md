@@ -9,6 +9,13 @@ class Cliente {
   +celular
 }
 
+class AntecedentesFinancieros {
+  +ingresoMensual
+  +antiguedadLaboralMeses
+  +deudaActual
+  +fechaActualizacion
+}
+
 class CuentaBancaria {
   +banco
   +tipo
@@ -20,6 +27,7 @@ class Simulacion {
   +monto
   +plazoMeses
   +tasa
+  +probabilidadAprobacion
   +fecha
 }
 
@@ -28,6 +36,13 @@ class Solicitud {
   +montoSolicitado
   +canal
   +estado
+}
+
+class DocumentoSolicitud {
+  +tipoDocumento
+  +rutaArchivo
+  +estadoOCR
+  +fechaCarga
 }
 
 class EvaluacionRiesgo {
@@ -105,12 +120,14 @@ class ReglaRiesgo {
   +vigente
 }
 
+Cliente "1" -- "0..1" AntecedentesFinancieros : posee
 Cliente "1" -- "1..*" CuentaBancaria
 Cliente "1" --> "0..*" Simulacion
 Cliente "1" --> "0..*" Solicitud
 Cliente "1" --> "0..*" Prestamo
 
 Simulacion "1" --> "0..1" Solicitud : baseDe
+Solicitud "1" --> "0..*" DocumentoSolicitud : adjunta
 Solicitud "1" --> "1" EvaluacionRiesgo
 Solicitud "0..1" --> "1" Prestamo : aprueba
 
@@ -131,6 +148,7 @@ Tarifa "0..*" --> "0..*" Simulacion : usadaEn
 Tarifa "0..*" --> "0..*" Prestamo : aplicadaEn
 
 note for Solicitud "estado ∈ {ingresada, rechazada, aprobada}"
+note for DocumentoSolicitud "estadoOCR ∈ {pendiente, extraido, fallido}"
 note for EvaluacionRiesgo "decision ∈ {aprueba, rechaza, condicional}"
 note for Prestamo "estado ∈ {activo, pagado, moroso, vencido}"
 note for Cuota "estado ∈ {pendiente, pagada, atrasada}"

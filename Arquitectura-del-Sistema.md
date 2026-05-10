@@ -3,7 +3,6 @@
 Esta sección describe la organización técnica y estructural del sistema de préstamos bancarios. El diseño se basa en una **Arquitectura en Capas** y sigue el patrón **Modelo-Vista-Controlador (MVC)** para garantizar la escalabilidad y el desacoplamiento de componentes.
 
 
-## Historia de Usuario 10:
 ## 1. Visión General
 El sistema está diseñado bajo un modelo de tres capas principales, lo que permite separar la interfaz de usuario de la lógica de procesamiento de créditos y la gestión de datos.
 

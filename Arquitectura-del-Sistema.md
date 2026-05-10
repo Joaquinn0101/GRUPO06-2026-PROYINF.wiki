@@ -10,7 +10,7 @@ El sistema está diseñado bajo un modelo de tres capas principales, lo que perm
 * **Capa de Negocio (Backend):** Contiene el motor de cálculo de tasas, la validación de requisitos y la máquina de estados que gestiona las solicitudes en estado "Pendiente".
 * **Capa de Persistencia (Base de Datos):** Encargada del almacenamiento seguro de perfiles de usuario, historiales de préstamos y documentos adjuntos.
 
-## 3. Estructura del Proyecto
+## 2. Estructura del Proyecto
 Basado en el entorno de desarrollo actual, el repositorio se organiza de la siguiente manera para facilitar la trazabilidad:
 
 * `/src`: Contiene el código fuente del backend y lógica de negocio.
@@ -20,7 +20,7 @@ Basado en el entorno de desarrollo actual, el repositorio se organiza de la sigu
 
 ---
 
-## 4. Justificación de Decisiones Técnicas
+## 3. Justificación de Decisiones Técnicas
 * **Patrón MVC:** Se eligió para facilitar el trabajo en paralelo de los miembros del **Grupo 6**, permitiendo que los cambios en la interfaz no afecten la lógica de cálculo del banco.
 * **Validación de Capas:** La implementación de pruebas unitarias independientes permite verificar la lógica de aprobación de créditos sin necesidad de levantar toda la infraestructura del frontend.
 

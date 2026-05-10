@@ -1,51 +1,38 @@
-# Patrones de Diseño
+# Justificación de Patrones y Trazabilidad 🛠️
 
-En esta sección se detallan los patrones de diseño aplicados en el desarrollo del sistema de préstamos bancarios. La elección de estos patrones busca cumplir con los principios de ingeniería de software, facilitando la extensibilidad y el mantenimiento del código.
+En cumplimiento con los requerimientos técnicos, esta sección detalla los patrones de arquitectura y diseño implementados en el código fuente, referenciando explícitamente las clases participantes, sus responsabilidades y la trazabilidad con nuestras pruebas unitarias.
 
-## 1. Modelo-Vista-Controlador (MVC)
-Este es el patrón arquitectónico central del proyecto. Se utiliza para separar la lógica de negocio de la interfaz de usuario y el manejo de datos.
+## 1. Patrones de Arquitectura y Diseño Aplicados
 
-* **Modelo:** Representa la estructura de los datos (Usuarios, Préstamos, Cuotas) y las reglas de negocio (cálculo de intereses).
-* **Vista:** La interfaz web donde el cliente simula su crédito y el administrador gestiona las solicitudes.
-* **Controlador:** Actúa como intermediario, procesando las solicitudes del usuario y actualizando el modelo o la vista según corresponda.
+### Modelo-Vista-Controlador (MVC)
+El proyecto estructura el código separando las responsabilidades de almacenamiento, reglas de negocio y visualización.
+* **Clases Participantes:** Entidades en `src/models/` (como `Usuario` y `Prestamo`), gestores en `src/controllers/`, y archivos de presentación en `src/views/`.
+* **Responsabilidad:** Los *Models* encapsulan los atributos de la base de datos, los *Controllers* actúan como intermediarios recibiendo el input del cliente, y las *Views* renderizan las pantallas del simulador y el panel de control.
 
-**Justificación:** Permite que el equipo trabaje en paralelo; por ejemplo, mientras se mejora la interfaz visual, la lógica de cálculo del préstamo permanece intacta.
+### Patrón Facade (Controlador de Dominio)
+Se implementó para simplificar la interacción del administrador con el sistema de aprobación, unificando operaciones complejas en una sola interfaz.
+* **Clase Participante:** `PanelAdministrativo`.
+* **Responsabilidad:** Expone métodos centralizados como `aprobar_solicitud` y `rechazar_solicitud`. Esta clase se encarga de orquestar el cambio de estado de la solicitud y notificar al sistema sin que la vista del administrador deba conocer la lógica interna de la base de datos.
 
----
-
-## 2. Patrón State (Estado)
-Dado que el flujo de una solicitud de préstamo es complejo y pasa por múltiples etapas, se implementó el patrón **State**.
-
-* **Estados Definidos:** `Nueva`, `Pendiente` (En revisión manual), `Aprobada`, `Rechazada` y `Firmada`.
-* **Funcionamiento:** El comportamiento de una solicitud cambia según su estado actual. Por ejemplo, una solicitud solo puede ser "Firmada" si previamente está en estado "Aprobada".
-
-**Justificación:** Evita el uso excesivo de condicionales (`if/else`) anidados y centraliza la lógica de transición de las solicitudes, cumpliendo con la visión del tutor Carlos Arévalo de tener un proceso supervisado.
-
-
+### Patrón Strategy (Servicio de Recomendación)
+Utilizado para encapsular la lógica de negocio relacionada con la evaluación de los perfiles financieros, permitiendo que el algoritmo pueda escalar o cambiar en el futuro sin afectar el resto del sistema.
+* **Clase Participante:** `SistemaRecomendacion`.
+* **Responsabilidad:** A través de su método `recomendar_prestamo`, procesa los antecedentes del usuario y aplica el algoritmo de evaluación de riesgo para determinar el monto y la viabilidad del crédito.
 
 ---
 
-## 3. Patrón Singleton
-Se utiliza principalmente en la gestión de la conexión a la base de datos o en el cargador de configuraciones globales del sistema.
+## 2. Trazabilidad de Pruebas Unitarias
 
-* **Implementación:** Garantiza que solo exista una instancia de la conexión a la base de datos en toda la ejecución de la aplicación.
+Para garantizar la robustez del sistema y cumplir con los requisitos de calidad del Grupo 6, se implementó una suite de pruebas unitarias enfocada en la capa de negocio. La trazabilidad entre los scripts de prueba y las clases funcionales es la siguiente:
 
-**Justificación:** Optimiza el uso de recursos del servidor al evitar la apertura innecesaria de múltiples conexiones simultáneas, asegurando la integridad de las transacciones de los préstamos.
-
----
-
-## 4. Patrón Strategy
-Si el sistema maneja diferentes tipos de créditos (Consumo, Hipotecario, Automotriz) con distintas fórmulas de cálculo, este patrón es ideal.
-
-* **Funcionamiento:** Define una familia de algoritmos de cálculo, encapsula cada uno y los hace intercambiables.
-
-**Justificación:** Facilita la adición de nuevos tipos de préstamos en el futuro sin modificar el código existente del simulador principal.
-
----
-
-## Resumen de Trazabilidad
-| Patrón | Módulo Relacionado | Archivo/Clase de Referencia |
+| Archivo de Prueba | Clase Testeada | Funcionalidad Validada |
 | :--- | :--- | :--- |
-| **MVC** | Sistema Completo | `src/controllers/`, `src/models/` |
-| **State** | Gestión de Solicitudes | `SolicitudState.java` (o similar) |
-| **Singleton** | Persistencia de Datos | `DatabaseConnection.java` |
+| `test_panel_administrativo.py` | `PanelAdministrativo` | Verifica que las acciones del administrador (`aprobar_solicitud`, `rechazar_solicitud`) cambien correctamente el estado de las entidades y gestionen los permisos correspondientes. |
+| `test_recomendacion.py` | `SistemaRecomendacion` | Valida el motor de cálculo asegurando que la función `recomendar_prestamo` retorne los valores correctos de tasas y montos según distintos p
+<img width="827" height="646" alt="0adbadf8-e42a-41ce-a476-789ef7edbf48" src="https://github.com/user-attachments/assets/2a263894-5670-4ac8-9d98-5fdee0f28bc9" />
+
+<img width="1091" height="477" alt="44baf419-a23e-471d-ada3-09ee0a407212" src="https://github.com/user-attachments/assets/42d500c2-91ac-4899-b62e-e99c54762902" />
+
+
+erfiles de riesgo ingresados. |
+

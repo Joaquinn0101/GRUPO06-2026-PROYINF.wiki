@@ -32,8 +32,8 @@ Para garantizar la robustez del sistema y cumplir con los requisitos de calidad 
 ---
 Los archivos .py están ubicados aqui: [Ver archivos](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/tree/dev/tester)
 ---
+<img width="1070" height="506" alt="prueba q usare" src="https://github.com/user-attachments/assets/2b3fd567-067d-4fb6-9df8-a16c485639a5" />
 
-<img width="827" height="646" alt="0adbadf8-e42a-41ce-a476-789ef7edbf48" src="https://github.com/user-attachments/assets/2a263894-5670-4ac8-9d98-5fdee0f28bc9" />
 
 <img width="1091" height="477" alt="44baf419-a23e-471d-ada3-09ee0a407212" src="https://github.com/user-attachments/assets/42d500c2-91ac-4899-b62e-e99c54762902" />
 

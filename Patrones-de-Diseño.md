@@ -20,15 +20,18 @@ Utilizado para encapsular la lógica de negocio relacionada con la evaluación d
 * **Responsabilidad:** A través de su método `recomendar_prestamo`, procesa los antecedentes del usuario y aplica el algoritmo de evaluación de riesgo para determinar el monto y la viabilidad del crédito.
 
 ---
-
 ## 2. Trazabilidad de Pruebas Unitarias
-Los archivos .py están ubicados aqui: [Ver archivos](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/tree/dev/tester)
 Para garantizar la robustez del sistema y cumplir con los requisitos de calidad del Grupo 6, se implementó una suite de pruebas unitarias enfocada en la capa de negocio. La trazabilidad entre los scripts de prueba y las clases funcionales es la siguiente:
 
 | Archivo de Prueba | Clase Testeada | Funcionalidad Validada |
 | :--- | :--- | :--- |
 | `test_panel_administrativo.py` | `PanelAdministrativo` | Verifica que las acciones del administrador (`aprobar_solicitud`, `rechazar_solicitud`) cambien correctamente el estado de las entidades y gestionen los permisos correspondientes. |
 | `test_recomendacion.py` | `SistemaRecomendacion` | Valida el motor de cálculo asegurando que la función `recomendar_prestamo` retorne los valores correctos de tasas y montos según distintos perfiles de riesgo ingresados. |
+
+
+---
+Los archivos .py están ubicados aqui: [Ver archivos](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/tree/dev/tester)
+---
 
 <img width="827" height="646" alt="0adbadf8-e42a-41ce-a476-789ef7edbf48" src="https://github.com/user-attachments/assets/2a263894-5670-4ac8-9d98-5fdee0f28bc9" />
 

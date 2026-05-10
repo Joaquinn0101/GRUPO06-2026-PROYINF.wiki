@@ -25,8 +25,8 @@ Para garantizar la robustez del sistema y cumplir con los requisitos de calidad 
 
 | Archivo de Prueba | Clase Testeada | Funcionalidad Validada |
 | :--- | :--- | :--- |
-| `test_panel_administrativo.py` | `PanelAdministrativo` | Verifica que las acciones del administrador (`aprobar_solicitud`, `rechazar_solicitud`) cambien correctamente el estado de las entidades y gestionen los permisos correspondientes. |
-| `test_recomendacion.py` | `SistemaRecomendacion` | Valida el motor de cálculo asegurando que la función `recomendar_prestamo` retorne los valores correctos de tasas y montos según distintos perfiles de riesgo ingresados. |
+| `test_recomendacion_endpoint.py` | `TestRecomendacionEndpoint` | Verifica que el endpoint `/loans/recommend` retorne monto y score correcto para un perfil financiero válido, y que rechace métodos HTTP incorrectos respondiendo con código 404. |
+| `test_simulate_endpoint.py` | `TestSimulateEndpoint` | Valida que el endpoint `/loans/simulate` retorne score y probabilidad para datos válidos. Además evidencia un bug: al ingresar todos los valores en cero, el sistema retorna score 1 en lugar de 0. |
 
 
 ---

@@ -34,7 +34,7 @@ Se utiliza principalmente en la gestión de la conexión a la base de datos o en
 
 ---
 
-## 4. Patrón Strategy (Opcional - Recomendado para el simulador)
+## 4. Patrón Strategy
 Si el sistema maneja diferentes tipos de créditos (Consumo, Hipotecario, Automotriz) con distintas fórmulas de cálculo, este patrón es ideal.
 
 * **Funcionamiento:** Define una familia de algoritmos de cálculo, encapsula cada uno y los hace intercambiables.

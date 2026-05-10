@@ -28,11 +28,11 @@ Para garantizar la robustez del sistema y cumplir con los requisitos de calidad 
 | Archivo de Prueba | Clase Testeada | Funcionalidad Validada |
 | :--- | :--- | :--- |
 | `test_panel_administrativo.py` | `PanelAdministrativo` | Verifica que las acciones del administrador (`aprobar_solicitud`, `rechazar_solicitud`) cambien correctamente el estado de las entidades y gestionen los permisos correspondientes. |
-| `test_recomendacion.py` | `SistemaRecomendacion` | Valida el motor de cálculo asegurando que la función `recomendar_prestamo` retorne los valores correctos de tasas y montos según distintos p
+| `test_recomendacion.py` | `SistemaRecomendacion` | Valida el motor de cálculo asegurando que la función `recomendar_prestamo` retorne los valores correctos de tasas y montos según distintos perfiles de riesgo ingresados. |
+
+
 <img width="827" height="646" alt="0adbadf8-e42a-41ce-a476-789ef7edbf48" src="https://github.com/user-attachments/assets/2a263894-5670-4ac8-9d98-5fdee0f28bc9" />
 
 <img width="1091" height="477" alt="44baf419-a23e-471d-ada3-09ee0a407212" src="https://github.com/user-attachments/assets/42d500c2-91ac-4899-b62e-e99c54762902" />
 
-
-erfiles de riesgo ingresados. |
 

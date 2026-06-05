@@ -17,4 +17,4 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [[Arquitectura del Sistema]]
 - [[Patrones de Diseño]]
 - [[Concerns]]
-- [[Iteracion HU]](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/wiki/Iteracion-HU)
+- [Iteracion HU](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/wiki/Iteracion-HU)

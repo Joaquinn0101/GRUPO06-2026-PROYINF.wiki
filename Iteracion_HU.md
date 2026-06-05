@@ -4,7 +4,7 @@ A partir de los resultados de las pruebas del Hito 3 y de la evaluación de arqu
 
 Se determinó **mantener** el alcance funcional y el objetivo principal de todas las HUs, ya que cubren correctamente los requerimientos del cliente y superaron las validaciones funcionales. Sin embargo, en cumplimiento con el análisis arquitectónico, se **modificaron** internamente los Criterios de Aceptación y las tareas técnicas de tres HUs críticas para mitigar los riesgos de Modificabilidad, Disponibilidad y Seguridad.
 
-Las modificaciones implementadas y su justificación son las siguientes[cite: 1]:
+Las modificaciones implementadas y su justificación son las siguientes:
 
 ### HUs Modificadas (Actualización de Criterios de Aceptación)
 

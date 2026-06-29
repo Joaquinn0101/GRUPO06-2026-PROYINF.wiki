@@ -41,6 +41,5 @@ La re-inspección permitió verificar que los *quality issues* asociados al uso 
 La evidencia de esta re-inspección fue versionada en la carpeta `inspections/`, junto con el screenshot de la inspección inicial.
 
 Evidencia también disponible:
-
-<img width="1917" height="997" alt="Re-Inspections_1" src="https://github.com/user-attachments/assets/10899f09-d1da-413b-b1ad-0d8dd1099d21" />
-<img width="1612" height="800" alt="Re_Inspections_2" src="https://github.com/user-attachments/assets/db2c43a6-a29d-489e-8630-448aadb446ed" />
+<img width="1000" height="400" alt="Re_Inspections_2" src="https://github.com/user-attachments/assets/db2c43a6-a29d-489e-8630-448aadb446ed" />
+<img width="1000" height="497" alt="Re-Inspections_1" src="https://github.com/user-attachments/assets/10899f09-d1da-413b-b1ad-0d8dd1099d21" />

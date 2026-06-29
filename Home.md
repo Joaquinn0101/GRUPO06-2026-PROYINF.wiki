@@ -21,3 +21,4 @@ Bienvenid@s. Esta es nuestra Wiki, donde estarán todos los puntos importantes d
 - [[Re-estimaciones]](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/wiki/Re%E2%80%90Estimaciones)
 - [[Inspections]]
 - [[Re-Inspections]]
+- [Pruebas de Carga con Apache JMeter](https://github.com/Joaquinn0101/GRUPO06-2026-PROYINF/wiki/Pruebas-de-Carga-con-Apache-JMeter)

@@ -37,3 +37,13 @@ Para las HUs que sí fueron integradas en los hitos posteriores, el análisis de
     Análisis: Difiere de la estimación original, aumentando al nuevo tope de la escala (13 SP).
 
     Justificación: En el Hito 2 se le dio el puntaje máximo por la integración de APIs de visión. Hoy, tras haber programado la HU10, el equipo sabe que procesar imágenes borrosas, autocompletar formularios y manejar las caídas de un servicio OCR externo es significativamente más complejo e incierto que la lógica interna del simulador. Por ende, se le asigna el nuevo valor de 13 SP para reflejar ese riesgo técnico desproporcionado.
+
+## Tabla
+
+| ID | Historia de Usuario | SP (Hito 2) | SP (Nuevo) | Justificación Técnica Actualizada |
+| :--- | :--- | :---: | :---: | :--- |
+| **HU10** | Oferta de Simulación Personalizada y Probabilidad de Aprobación | 8 | **8** | **Estimación correcta (Implementada).** Alta complejidad confirmada en la práctica por el desarrollo del algoritmo dinámico central del MVP. |
+| **HU11** | Captura y Extracción Digital de Datos | 8 | **13** | **Aumenta (No implementada).** Riesgo técnico extremo al requerir procesamiento de imágenes borrosas y manejo de fallos con una API OCR externa. |
+| **HU08** | Validación de Identidad | 5 | **8** | **Aumenta (No implementada).** Mayor complejidad descubierta tras análisis ATAM, requiriendo validación estricta de seguridad y sesión directamente en el backend. |
+| **HU09** | Notificación Omnicanal de Vencimiento | 5 | **5** | **Se mantiene (No implementada).** Esfuerzo medio y predecible para la configuración de procesos automatizados (cron jobs) y APIs de mensajería. |
+| **HU07** | Panel de Administración y Revisión de Documentos | 3 | **3** | **Estimación correcta (Implementada).** Baja complejidad confirmada en el desarrollo, centrada principalmente en vistas, control de acceso y base de datos. |
